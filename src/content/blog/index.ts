@@ -1,4 +1,5 @@
 import type { BlogPost } from "./types";
+import { prepareDeckForWinterPacificNorthwest } from "./prepare-deck-for-winter-pacific-northwest";
 import { chooseExteriorPaintColorsPacificNorthwest } from "./choose-exterior-paint-colors-pacific-northwest";
 import { chooseInteriorPaintSheenByRoom } from "./choose-interior-paint-sheen-by-room";
 import { bathroomMoistureAndPaint } from "./bathroom-moisture-and-paint";
@@ -17,6 +18,7 @@ export type { BlogPost, BlogSection, BlogLink } from "./types";
 
 /** Newest first. */
 export const blogPosts: BlogPost[] = [
+  prepareDeckForWinterPacificNorthwest,
   chooseExteriorPaintColorsPacificNorthwest,
   fenceRepairVsReplacement,
   chooseInteriorPaintSheenByRoom,
