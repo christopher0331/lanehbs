@@ -1,4 +1,5 @@
 import type { BlogPost } from "./types";
+import { refinishInteriorStairsAndRailings } from "./refinish-interior-stairs-and-railings";
 import { repairPunchListBeforeListing } from "./repair-punch-list-before-listing";
 import { refreshInteriorDoorsBaseboards } from "./refresh-interior-doors-baseboards";
 import { chooseExteriorPaintColorsPacificNorthwest } from "./choose-exterior-paint-colors-pacific-northwest";
@@ -19,6 +20,7 @@ export type { BlogPost, BlogSection, BlogLink } from "./types";
 
 /** Newest first. */
 export const blogPosts: BlogPost[] = [
+  refinishInteriorStairsAndRailings,
   repairPunchListBeforeListing,
   refreshInteriorDoorsBaseboards,
   chooseExteriorPaintColorsPacificNorthwest,
