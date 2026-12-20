@@ -126,7 +126,7 @@ export default function Gallery() {
 
         {/* Masonry-style grid */}
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 auto-rows-[220px]">
-          {galleryImages.map((img) => (
+          {galleryImages.map((img, i) => (
             <div
               key={img.src}
               className={`group relative overflow-hidden cursor-pointer ${
