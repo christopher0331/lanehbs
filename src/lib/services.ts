@@ -1,4 +1,10 @@
 import type { FaqItem } from "@/lib/seo";
+import {
+  carpentryProjectPhotos,
+  interiorPaintingProjectPhotos,
+  remodelProjectPhotos,
+  type ProjectPhoto,
+} from "@/lib/projectPhotos";
 
 export type ServicePage = {
   slug: string;
@@ -13,6 +19,7 @@ export type ServicePage = {
   faqs: FaqItem[];
   image: string;
   relatedSlugs: string[];
+  projectPhotos?: ProjectPhoto[];
 };
 
 export const servicePages: ServicePage[] = [
@@ -63,6 +70,7 @@ export const servicePages: ServicePage[] = [
     ],
     image: "/images/painting16.jpg",
     relatedSlugs: ["exterior-painting", "remodeling-renovation", "repairs-carpentry"],
+    projectPhotos: interiorPaintingProjectPhotos,
   },
   {
     slug: "exterior-painting",
@@ -195,8 +203,9 @@ export const servicePages: ServicePage[] = [
           "We’re a painting and general contracting team — remodel and renovation work is part of what we do, not an afterthought.",
       },
     ],
-    image: "/images/from-lane/lane-30-4772.jpg",
+    image: "/images/from-lane/lane-39-kitchen-remodel-after.webp",
     relatedSlugs: ["interior-painting", "repairs-carpentry", "decks-fences"],
+    projectPhotos: remodelProjectPhotos,
   },
   {
     slug: "decks-fences",
@@ -288,6 +297,7 @@ export const servicePages: ServicePage[] = [
     ],
     image: "/images/from-lane/lane-07-1199.jpg",
     relatedSlugs: ["exterior-painting", "decks-fences", "remodeling-renovation"],
+    projectPhotos: carpentryProjectPhotos,
   },
 ];
 

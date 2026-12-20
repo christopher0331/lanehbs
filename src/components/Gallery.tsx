@@ -3,29 +3,42 @@
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { X, ChevronLeft, ChevronRight, ZoomIn } from "lucide-react";
+import { remodelProjectPhotos } from "@/lib/projectPhotos";
 
 const galleryImages: {
   src: string;
   alt: string;
   label: string;
+  caption?: string;
   position?: string;
+  span?: "large" | "wide";
 }[] = [
+  // Recent remodel before-and-after work
+  { ...remodelProjectPhotos[0], span: "large" },
+  remodelProjectPhotos[1],
+  { ...remodelProjectPhotos[2], span: "wide" },
+  remodelProjectPhotos[3],
+  { ...remodelProjectPhotos[4], span: "large" },
+  remodelProjectPhotos[5],
+  remodelProjectPhotos[6],
+  remodelProjectPhotos[7],
+
   // Featured finished work
-  { src: "/images/painting16.jpg", alt: "Kitchen cabinet painting — dark finish", label: "Interior" },
+  { src: "/images/painting16.jpg", alt: "Kitchen cabinet painting — dark finish", label: "Interior", span: "large" },
   { src: "/images/from-lane/lane-03-45.jpg", alt: "Completed wraparound deck with modern railing", label: "Deck" },
   { src: "/images/painting3.jpg", alt: "Kitchen renovation in progress", label: "Renovation" },
-  { src: "/images/from-lane/lane-25-1450.jpg", alt: "Freshly stained multi-level deck", label: "Deck" },
+  { src: "/images/from-lane/lane-25-1450.jpg", alt: "Freshly stained multi-level deck", label: "Deck", span: "wide" },
   { src: "/images/painting.jpg", alt: "Exterior commercial painting", label: "Exterior" },
-  { src: "/images/from-lane/lane-33-1513.jpg", alt: "Luxury vinyl plank flooring installation", label: "Flooring" },
+  { src: "/images/from-lane/lane-33-1513.jpg", alt: "Luxury vinyl plank flooring installation", label: "Flooring", span: "large" },
   { src: "/images/painting2.jpg", alt: "Cabinet painting workshop", label: "Cabinets" },
   { src: "/images/from-lane/lane-22-62.jpg", alt: "Modern deck on grey exterior home", label: "Deck" },
   { src: "/images/painting6.jpg", alt: "Exterior house painting", label: "Exterior" },
   { src: "/images/from-lane/lane-20-1512.jpg", alt: "New cedar railing with black metal balusters", label: "Deck" },
   { src: "/images/painting7.jpg", alt: "Deck staining project", label: "Deck" },
-  { src: "/images/from-lane/lane-01-46.jpg", alt: "Elevated deck with water view", label: "Deck" },
+  { src: "/images/from-lane/lane-01-46.jpg", alt: "Elevated deck with water view", label: "Deck", span: "wide" },
   { src: "/images/painting5.jpg", alt: "Interior painting detail", label: "Interior" },
   { src: "/images/from-lane/lane-34-1511.jpg", alt: "Flooring install with underlayment", label: "Flooring" },
-  { src: "/images/painting8.jpg", alt: "Professional painting work", label: "Residential" },
+  { src: "/images/painting8.jpg", alt: "Professional painting work", label: "Residential", span: "large" },
   { src: "/images/from-lane/lane-16-48.jpg", alt: "Residential deck renovation", label: "Deck" },
 
   // Process / active job photos
@@ -113,12 +126,12 @@ export default function Gallery() {
 
         {/* Masonry-style grid */}
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 auto-rows-[220px]">
-          {galleryImages.map((img, i) => (
+          {galleryImages.map((img) => (
             <div
               key={img.src}
               className={`group relative overflow-hidden cursor-pointer ${
-                i === 0 || i === 5 || i === 16 ? "col-span-2 row-span-2" : ""
-              } ${i === 3 || i === 11 ? "col-span-2" : ""}`}
+                img.span === "large" ? "col-span-2 row-span-2" : ""
+              } ${img.span === "wide" ? "col-span-2" : ""}`}
               onClick={() => setLightboxIdx(i)}
             >
               <Image
@@ -187,8 +200,15 @@ export default function Gallery() {
           >
             <ChevronRight size={28} />
           </button>
-          <div className="absolute bottom-6 text-white/40 text-sm">
-            {lightboxIdx + 1} / {galleryImages.length}
+          <div className="absolute bottom-6 left-6 right-6 text-center">
+            {galleryImages[lightboxIdx].caption ? (
+              <p className="text-white/70 text-sm mb-2 max-w-3xl mx-auto">
+                {galleryImages[lightboxIdx].caption}
+              </p>
+            ) : null}
+            <div className="text-white/40 text-sm">
+              {lightboxIdx + 1} / {galleryImages.length}
+            </div>
           </div>
         </div>
       )}
