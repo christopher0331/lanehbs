@@ -1,4 +1,5 @@
 import type { BlogPost } from "./types";
+import { fireplaceSurroundMantelRefresh } from "./fireplace-surround-mantel-refresh";
 import { popcornTexturedCeilingRepairPainting } from "./popcorn-textured-ceiling-repair-painting";
 import { exteriorEntryDoorRefinishOrReplace } from "./exterior-entry-door-refinish-or-replace";
 import { refinishInteriorStairsAndRailings } from "./refinish-interior-stairs-and-railings";
@@ -22,6 +23,7 @@ export type { BlogPost, BlogSection, BlogLink } from "./types";
 
 /** Newest first. */
 export const blogPosts: BlogPost[] = [
+  fireplaceSurroundMantelRefresh,
   popcornTexturedCeilingRepairPainting,
   exteriorEntryDoorRefinishOrReplace,
   refinishInteriorStairsAndRailings,
