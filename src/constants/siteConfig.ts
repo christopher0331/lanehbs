@@ -12,7 +12,7 @@ export const SITE_CONFIG = {
   email: "lanehbs@gmail.com",
   /** Where estimate-form notifications are sent. Not displayed. */
   formRecipientEmail: "lane@lanehbsllc.com",
-  license: "LANEHHB7912R",
+  license: "LANEHHB791R2",
   address: {
     city: "Lake Tapps",
     state: "WA",

@@ -813,7 +813,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Punch list closed. License LANEHHB7912R, insured work.",
+        body: "Punch list closed. License LANEHHB791R2, insured work.",
       },
     ],
     attractions: [
@@ -901,7 +901,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
     introLead:
       "Deer Island Drive E is the neighborhood. There is no second loop, no plateau cul-de-sac behind the docks. Houses sit on low-bank and bulkhead lots with western afternoon light and splash off the reservoir. Siding, fascia, and decks fail from sun and moisture together — not from a generic “lakeside” slogan copied from a wider West Tapps Highway street, and not from the same peninsula geometry as Snag Island.",
     introBody:
-      "Lane Home & Business Services LLC is based in Lake Tapps. Lane Vanderwaal will not invent a house count on Deer Island Drive E. We will plan a job around one dead-end road, Dieringer school-year traffic on the highway, and occupied cabins that became year-round homes. Licensed work — LANEHHB7912R — with wash, repair, and prime before color. Shoreline questions stay with Pierce County and Cascade Water Alliance, not with a paint chip.",
+      "Lane Home & Business Services LLC is based in Lake Tapps. Lane Vanderwaal will not invent a house count on Deer Island Drive E. We will plan a job around one dead-end road, Dieringer school-year traffic on the highway, and occupied cabins that became year-round homes. Licensed work — LANEHHB791R2 — with wash, repair, and prime before color. Shoreline questions stay with Pierce County and Cascade Water Alliance, not with a paint chip.",
     trustCards: [
       {
         icon: "car",
@@ -1027,7 +1027,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Punch list in daylight on the lake side and the street side. Licensed, insured closeout — LANEHHB7912R — same as every other Lake Tapps job.",
+        body: "Punch list in daylight on the lake side and the street side. Licensed, insured closeout — LANEHHB791R2 — same as every other Lake Tapps job.",
       },
     ],
     attractions: [
@@ -1121,7 +1121,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
     introLead:
       "Homes along Island Parkway East sit on a handful of islands tied together by vehicle and walking bridges. Inland elevations face fairways and the public 9-hole course at 20818 Island Parkway East — irrigation mist, weekend golf traffic, and neighbors who notice a sloppy exterior from the cart path. Channel lots face quieter water between islands, not the same open-water fetch as Snag Island Drive. That split is why one Tapps Island street can need extra wash time while the next one is fighting sprinkler stain on south siding.",
     introBody:
-      "Lane Home & Business Services LLC is based in Lake Tapps. Lane Vanderwaal will not invent a house count on 199th Ave Ct E or claim a gate-code résumé. We will wash, repair soft trim, and wait for dry windows that differ from lot to lot. Tapps Island Association expectations, occupied-home protection, and Dieringer School District calendars — Lake Tapps Elementary and North Tapps Middle School, not the Sumner-Bonney Lake clock used on the plateau — shape how we stage a trailer behind the gate. Licensed work: LANEHHB7912R.",
+      "Lane Home & Business Services LLC is based in Lake Tapps. Lane Vanderwaal will not invent a house count on 199th Ave Ct E or claim a gate-code résumé. We will wash, repair soft trim, and wait for dry windows that differ from lot to lot. Tapps Island Association expectations, occupied-home protection, and Dieringer School District calendars — Lake Tapps Elementary and North Tapps Middle School, not the Sumner-Bonney Lake clock used on the plateau — shape how we stage a trailer behind the gate. Licensed work: LANEHHB791R2.",
     trustCards: [
       {
         icon: "clipboard",
@@ -1247,7 +1247,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB7912R — same as every other Lake Tapps job.",
+        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB791R2 — same as every other Lake Tapps job.",
       },
     ],
     attractions: [
@@ -1341,7 +1341,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
     introLead:
       "Homes along 194th Avenue East, 193rd Avenue East, Church Lake Drive East, 76th Street East, and Bonney Lake Boulevard East sit against the city’s busiest Lake Tapps park: boat launch, beach, skate park, ball fields, and summer concerts. That is a different job than West Tapps Highway view decks farther north, and it is not Tapps Island behind a gate. Siding picks up dust from trailers; north walls still stay damp off the reservoir; neighbors notice a messy job site because the whole city uses this shoreline on weekends.",
     introBody:
-      "Lane Home & Business Services LLC is based in Lake Tapps. Lane Vanderwaal will not invent a house count on Church Lake Drive E or claim we painted every elevation facing the launch. We will wash, repair soft trim, and wait for dry windows that differ from a south-shore lot to an inland street a block off the park. City of Bonney Lake permits, occupied-home protection, and Sumner-Bonney Lake School District calendars — Emerald Hills Elementary at 19515 South Tapps Drive E and Bonney Lake Elementary at 18715 80th St E — shape how we stage a trailer. Licensed work: LANEHHB7912R. Church Lake Drive is part of this south-end cluster; we are not building a separate Church Lake page. The SR 410 civic core around Main Street E and Veterans Memorial Drive E is a different neighborhood — Downtown Bonney Lake — not this park-adjacent south shore.",
+      "Lane Home & Business Services LLC is based in Lake Tapps. Lane Vanderwaal will not invent a house count on Church Lake Drive E or claim we painted every elevation facing the launch. We will wash, repair soft trim, and wait for dry windows that differ from a south-shore lot to an inland street a block off the park. City of Bonney Lake permits, occupied-home protection, and Sumner-Bonney Lake School District calendars — Emerald Hills Elementary at 19515 South Tapps Drive E and Bonney Lake Elementary at 18715 80th St E — shape how we stage a trailer. Licensed work: LANEHHB791R2. Church Lake Drive is part of this south-end cluster; we are not building a separate Church Lake page. The SR 410 civic core around Main Street E and Veterans Memorial Drive E is a different neighborhood — Downtown Bonney Lake — not this park-adjacent south shore.",
     trustCards: [
       {
         icon: "car",
@@ -1467,7 +1467,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB7912R — same as every other Lake Tapps job.",
+        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB791R2 — same as every other Lake Tapps job.",
       },
     ],
     attractions: [
@@ -1561,7 +1561,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
     introLead:
       "Homes along Tacoma Point Drive E sit on the water or a short walk from it. Evergreen Point streets and inland loops such as 184th Avenue East, 186th Avenue East, 17th Street East, and 14th Street Court East share the same Improvement Club parks without every lot being a bulkhead. Access typically comes off Lake Tapps Parkway E and 182nd Ave E — a different geometry than Deer Island’s single T off Sumner-Tapps Highway E, and nothing like West Tapps Highway view decks farther south. Siding picks up cove fog on the lake side and trailer dust inland; neighbors notice a messy job site because the private launch and Big Park sit at the entrance.",
     introBody:
-      "Lane Home & Business Services LLC is based in Lake Tapps. Lane Vanderwaal will not invent a house count on Tacoma Point Drive E or claim we painted every elevation facing the small-park pier. We will wash, repair soft trim, and wait for dry windows that differ from a cove lot to an acreage rambler on 17th St E. Pierce County permits, occupied-home protection, and Dieringer School District calendars — Lake Tapps Elementary at 1320 178th Ave E, Dieringer Heights Elementary at 21727 34th St E, and North Tapps Middle School at 20029 12th St E — shape how we stage a trailer. Licensed work: LANEHHB7912R. Evergreen Point is the sister peninsula on this page; we are not building a separate Evergreen Point route.",
+      "Lane Home & Business Services LLC is based in Lake Tapps. Lane Vanderwaal will not invent a house count on Tacoma Point Drive E or claim we painted every elevation facing the small-park pier. We will wash, repair soft trim, and wait for dry windows that differ from a cove lot to an acreage rambler on 17th St E. Pierce County permits, occupied-home protection, and Dieringer School District calendars — Lake Tapps Elementary at 1320 178th Ave E, Dieringer Heights Elementary at 21727 34th St E, and North Tapps Middle School at 20029 12th St E — shape how we stage a trailer. Licensed work: LANEHHB791R2. Evergreen Point is the sister peninsula on this page; we are not building a separate Evergreen Point route.",
     trustCards: [
       {
         icon: "users",
@@ -1687,7 +1687,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB7912R — same as every other Lake Tapps job.",
+        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB791R2 — same as every other Lake Tapps job.",
       },
     ],
     attractions: [
@@ -1781,7 +1781,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
     introLead:
       "The Census Bureau counts Prairie Ridge as its own place — more than twelve thousand people on about four square miles of unincorporated Pierce County. Lots along 128th Street E, 122nd Street Court E, 127th Street E, Prairie Ridge Drive E, 214th Avenue E, and 215th Avenue E sit on the ridge above South Prairie Creek, not on the reservoir. That is a different job than Allan Yorke’s city park and launch, West Tapps Highway view decks, or North Lake Tapps Park summer gates. The 214th Avenue E that runs through Prairie Ridge is the south-of-410 CDP grid around 128th Street E — not Quiet Water’s 2004 PDD east of 214th at 29th–40th Street E. Siding here takes wind and rain. Greenbelt edges stay damp. Neighbors notice a messy job because these are sidewalk-close 1960s streets, not acreage.",
     introBody:
-      "Lane Home & Business Services LLC estimates Prairie Ridge jobs from a Lake Tapps base with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a house count on 128th Street E or claim we painted the Recreation Hall. We will walk your trim, manufactured-home or stick-built elevation, and occupied kitchen honestly, then send structural questions to Pierce County — not the Bonney Lake Permit Center — unless the parcel actually sits in the city. Prairie Ridge Maintenance Co. manages the common parks and greenbelts; county roads and the Sheriff’s Office handle the streets that were deeded over in the 1960s. Prep still starts the same way: wash, repair, prime, then coat.",
+      "Lane Home & Business Services LLC estimates Prairie Ridge jobs from a Lake Tapps base with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a house count on 128th Street E or claim we painted the Recreation Hall. We will walk your trim, manufactured-home or stick-built elevation, and occupied kitchen honestly, then send structural questions to Pierce County — not the Bonney Lake Permit Center — unless the parcel actually sits in the city. Prairie Ridge Maintenance Co. manages the common parks and greenbelts; county roads and the Sheriff’s Office handle the streets that were deeded over in the 1960s. Prep still starts the same way: wash, repair, prime, then coat.",
     trustCards: [
       {
         icon: "clipboard",
@@ -1907,7 +1907,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Elevations and rooms walked in daylight. Licensed, insured closeout — LANEHHB7912R.",
+        body: "Elevations and rooms walked in daylight. Licensed, insured closeout — LANEHHB791R2.",
       },
     ],
     attractions: [
@@ -2001,7 +2001,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
     introLead:
       "Homes along North Island Drive East and South Island Drive East sit on the water or a short walk from it. Maple Point — the 1963 addition to the 1962 Inlet Island plat — shares the same Inlet Island Maintenance Company park. Cascade Drive East, 205th Avenue East, 60th Street East, South Vista Drive East, and Rainier Drive East fill in the inland loops. Access comes off State Route 410 onto 64th Street East and across a causeway: one road in, one road out. That is a different geometry than Snag Island Drive farther north on the east shore, and nothing like Allan Yorke’s public park streets on the south end. Siding picks up inlet fog on the conveyance side and reflected UV on walls that face the open lake to the west.",
     introBody:
-      "Lane Home & Business Services LLC is based in Lake Tapps. Lane Vanderwaal will not invent a house count on North Island Drive E or claim we painted the clubhouse at 5401 South Island Drive. We will wash, repair soft trim, and wait for dry windows that differ from a cove lot to a west-facing rambler on South Island Drive E. City of Bonney Lake permits, occupied-home protection, and Sumner-Bonney Lake calendars — Emerald Hills Elementary at 19515 South Tapps Drive E, Lakeridge Middle School at 5909 Myers Road E, and Bonney Lake High School at 10920 199th Avenue Court East — shape how we stage a trailer. Licensed work: LANEHHB7912R. Maple Point is the sister addition on this page; we are not building a separate Maple Point route. Lakeridge the subdivision is a different West Tapps Maintenance Co. community — this page is the Inlet Island / Maple Point peninsula only.",
+      "Lane Home & Business Services LLC is based in Lake Tapps. Lane Vanderwaal will not invent a house count on North Island Drive E or claim we painted the clubhouse at 5401 South Island Drive. We will wash, repair soft trim, and wait for dry windows that differ from a cove lot to a west-facing rambler on South Island Drive E. City of Bonney Lake permits, occupied-home protection, and Sumner-Bonney Lake calendars — Emerald Hills Elementary at 19515 South Tapps Drive E, Lakeridge Middle School at 5909 Myers Road E, and Bonney Lake High School at 10920 199th Avenue Court East — shape how we stage a trailer. Licensed work: LANEHHB791R2. Maple Point is the sister addition on this page; we are not building a separate Maple Point route. Lakeridge the subdivision is a different West Tapps Maintenance Co. community — this page is the Inlet Island / Maple Point peninsula only.",
     trustCards: [
       {
         icon: "clipboard",
@@ -2127,7 +2127,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB7912R — same as every other Lake Tapps job.",
+        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB791R2 — same as every other Lake Tapps job.",
       },
     ],
     attractions: [
@@ -2221,7 +2221,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
     introLead:
       "Homes along 198th Avenue East, 9th Street East, 8th Street Court East, 11th Street East, and 12th Street East sit against Pierce County’s 135-acre North Lake Tapps Park — sandy swim beach, boat launch, picnic tables, and a peninsula walk to a Mount Rainier viewpoint. That is a different job than Tacoma Point Drive E behind optional Improvement Club keys, and it is not Allan Yorke’s city park at the south end. Siding picks up dust from trailers queued on 198th; north walls still stay damp off the reservoir; neighbors notice a messy job site because the whole county uses this shoreline on weekends.",
     introBody:
-      "Lane Home & Business Services LLC is based in Lake Tapps. Lane Vanderwaal will not invent a house count on 198th Ave E or claim we painted every elevation facing the park gate. We will wash, repair soft trim, and wait for dry windows that differ from a near-shore lot to an inland rambler a block off 12th St E. Pierce County permits, occupied-home protection, and Dieringer School District calendars — North Tapps Middle School at 20029 12th St E, Lake Tapps Elementary at 1320 178th Ave E, and Dieringer Heights Elementary at 21727 34th St E — shape how we stage a trailer. Licensed work: LANEHHB7912R. Dieringer is the historic school-community name for this north-shore cluster; we are not building a separate Dieringer page, and we are not creating a Lakeridge or West Tapps Maintenance Co. route. Quiet Water — the 2004 inland PDD east of 214th Avenue E on Quiet Water Loop E — is a different neighborhood; those cul-de-sacs are not park-road houses.",
+      "Lane Home & Business Services LLC is based in Lake Tapps. Lane Vanderwaal will not invent a house count on 198th Ave E or claim we painted every elevation facing the park gate. We will wash, repair soft trim, and wait for dry windows that differ from a near-shore lot to an inland rambler a block off 12th St E. Pierce County permits, occupied-home protection, and Dieringer School District calendars — North Tapps Middle School at 20029 12th St E, Lake Tapps Elementary at 1320 178th Ave E, and Dieringer Heights Elementary at 21727 34th St E — shape how we stage a trailer. Licensed work: LANEHHB791R2. Dieringer is the historic school-community name for this north-shore cluster; we are not building a separate Dieringer page, and we are not creating a Lakeridge or West Tapps Maintenance Co. route. Quiet Water — the 2004 inland PDD east of 214th Avenue E on Quiet Water Loop E — is a different neighborhood; those cul-de-sacs are not park-road houses.",
     trustCards: [
       {
         icon: "car",
@@ -2347,7 +2347,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB7912R — same as every other Lake Tapps job.",
+        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB791R2 — same as every other Lake Tapps job.",
       },
     ],
     attractions: [
@@ -2441,7 +2441,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
     introLead:
       "The Debra Jane Lake Plat recorded in 1959 put about 440 relatively large lots around a spring-fed lake the association still owns. That water is not Lake Tapps. It is not the WDFW access lake named Bonney Lake. Shore houses on McGhee Drive E and 68th Street E pick up algae, fog, and reflected light off a quiet surface; inland streets such as 185th Avenue E sit closer to the association’s Upper and Lower Parks than to any public boat ramp. That is a different job than Allan Yorke’s city launch on the reservoir, Inlet Island’s 64th Street E causeway, or Prairie Ridge’s inland county grid.",
     introBody:
-      "Lane Home & Business Services LLC estimates Lake Jane Estates jobs from a Lake Tapps base with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a house count on McGhee Drive E or claim we stained a named private dock. We will walk your trim, still-water deck, and occupied kitchen honestly, then send structural questions to the City of Bonney Lake — not Pierce County’s unincorporated desk and not Cascade Water Alliance — unless the parcel actually sits outside the city. Lake Jane Estates (the association that began as T&J Maintenance Company) manages the lake, parks, and architectural applications. Prep still starts the same way: wash, repair, prime, then coat. We are not building a separate Debra Jane page; the lake and the plat are this neighborhood.",
+      "Lane Home & Business Services LLC estimates Lake Jane Estates jobs from a Lake Tapps base with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a house count on McGhee Drive E or claim we stained a named private dock. We will walk your trim, still-water deck, and occupied kitchen honestly, then send structural questions to the City of Bonney Lake — not Pierce County’s unincorporated desk and not Cascade Water Alliance — unless the parcel actually sits outside the city. Lake Jane Estates (the association that began as T&J Maintenance Company) manages the lake, parks, and architectural applications. Prep still starts the same way: wash, repair, prime, then coat. We are not building a separate Debra Jane page; the lake and the plat are this neighborhood.",
     trustCards: [
       {
         icon: "waves",
@@ -2567,7 +2567,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB7912R — same as every other Lake Tapps-area job.",
+        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB791R2 — same as every other Lake Tapps-area job.",
       },
     ],
     attractions: [
@@ -2661,7 +2661,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
     introLead:
       "Rhodes Lake Road E drops past a city park the town bought in 2013 so the public could finally stand at a fenced viewpoint over a 70-foot drop on Fennel Creek. Houses on 188th Avenue Court E, 119th Street Court E, 113th Street Court E, and Whiskey Run Road E sit in that same wooded pocket — moss on north siding, slick deck treads after a rain, and a collector road that already carries school and park traffic. That is a different job than Allan Yorke’s city launch, Lake Jane Estates’ still kettle lake, or Prairie Ridge’s inland county grid.",
     introBody:
-      "Lane Home & Business Services LLC estimates Victor Falls jobs from a Lake Tapps base with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a house count on 188th Avenue Court E or claim we stained a named ravine deck. We will walk your trim, shaded deck, and occupied kitchen honestly, then send structural questions to the City of Bonney Lake — not Pierce County’s unincorporated desk and not Cascade Water Alliance — unless the parcel actually sits outside the city. Some plats still keep association packets; we read the one you have instead of assuming a single neighborhood HOA. Prep still starts the same way: wash, repair, prime, then coat. We are not building a separate Fennel Creek page; the falls, the school street, and the ravine are this neighborhood.",
+      "Lane Home & Business Services LLC estimates Victor Falls jobs from a Lake Tapps base with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a house count on 188th Avenue Court E or claim we stained a named ravine deck. We will walk your trim, shaded deck, and occupied kitchen honestly, then send structural questions to the City of Bonney Lake — not Pierce County’s unincorporated desk and not Cascade Water Alliance — unless the parcel actually sits outside the city. Some plats still keep association packets; we read the one you have instead of assuming a single neighborhood HOA. Prep still starts the same way: wash, repair, prime, then coat. We are not building a separate Fennel Creek page; the falls, the school street, and the ravine are this neighborhood.",
     trustCards: [
       {
         icon: "trees",
@@ -2787,7 +2787,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB7912R — same as every other Lake Tapps-area job.",
+        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB791R2 — same as every other Lake Tapps-area job.",
       },
     ],
     attractions: [
@@ -2881,7 +2881,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
     introLead:
       "Bonney Lake’s Downtown Center sits where SR 410 meets Veterans Memorial Drive E, with City Hall and court in the Justice and Municipal Center at 9002 Main Street E and the Pierce County Library branch next door at 18501 90th Street E. Storefronts and offices take arterial grit; hillside houses off Main, 89th, 90th, and Angeline still need occupied interiors. That is a different job than Allan Yorke’s south-end launch, Victor Falls’ Fennel Creek ravine, Lake Jane Estates’ still kettle lake, or Prairie Ridge’s unincorporated grid.",
     introBody:
-      "Lane Home & Business Services LLC estimates Downtown Bonney Lake jobs from a Lake Tapps base with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a storefront count on Veterans Memorial Drive E or claim we painted a named suite on Main Street E. We will walk your highway elevation, occupied office, or hillside kitchen honestly, then send structural and design-review questions to the City of Bonney Lake Permit Center — physically at 21719 96th Street E in Buckley, not at the Main Street civic building and not at Pierce County’s unincorporated desk. Cosmetic paint is usually maintenance. Prep still starts the same way: wash, repair, prime, then coat. We are not building a separate Midtown, Eastown, Lakeridge, or Angeline page; the 410 civic campus, the library block, and the hillside streets that feed it are this neighborhood.",
+      "Lane Home & Business Services LLC estimates Downtown Bonney Lake jobs from a Lake Tapps base with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a storefront count on Veterans Memorial Drive E or claim we painted a named suite on Main Street E. We will walk your highway elevation, occupied office, or hillside kitchen honestly, then send structural and design-review questions to the City of Bonney Lake Permit Center — physically at 21719 96th Street E in Buckley, not at the Main Street civic building and not at Pierce County’s unincorporated desk. Cosmetic paint is usually maintenance. Prep still starts the same way: wash, repair, prime, then coat. We are not building a separate Midtown, Eastown, Lakeridge, or Angeline page; the 410 civic campus, the library block, and the hillside streets that feed it are this neighborhood.",
     trustCards: [
       {
         icon: "car",
@@ -3007,7 +3007,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Punch list in daylight — shop, office, or house. Licensed, insured closeout — LANEHHB7912R — same as every other Lake Tapps-area job.",
+        body: "Punch list in daylight — shop, office, or house. Licensed, insured closeout — LANEHHB791R2 — same as every other Lake Tapps-area job.",
       },
     ],
     attractions: [
@@ -3101,7 +3101,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
     introLead:
       "Quiet Water sits on the east side of 214th Avenue E with tree-lined entries and no through streets. The association’s own description is 159 homes around pasture, woods, and wetlands — many with Mount Rainier views, almost none with a dock. Quiet Water Loop E, 29th Street E, 31st Street E, 26th Street E, and 216th Avenue Court E are the working addresses. Dieringer Heights Elementary at 21727 34th Street E is the next block, not a distant bus ride. That is a different geometry than 198th Avenue E into the county park, and it is not the 214th Avenue E that Prairie Ridge uses around 128th Street E south of State Route 410.",
     introBody:
-      "Lane Home & Business Services LLC estimates Quiet Water jobs from a Lake Tapps base with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a house count on Quiet Water Loop E or claim we painted the neighborhood park playset. We will walk your 2000s siding, backyard deck, and occupied interiors honestly, then send structural questions to Pierce County and exterior-change questions to the Quiet Water HOA. Some lots sit against association drain-field or wetland tracts; that moisture is woods-and-pasture shade, not Cascade Water Alliance splash. We are not building a separate Dieringer page — the school name is the weekday clock here, not a second neighborhood route.",
+      "Lane Home & Business Services LLC estimates Quiet Water jobs from a Lake Tapps base with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a house count on Quiet Water Loop E or claim we painted the neighborhood park playset. We will walk your 2000s siding, backyard deck, and occupied interiors honestly, then send structural questions to Pierce County and exterior-change questions to the Quiet Water HOA. Some lots sit against association drain-field or wetland tracts; that moisture is woods-and-pasture shade, not Cascade Water Alliance splash. We are not building a separate Dieringer page — the school name is the weekday clock here, not a second neighborhood route.",
     trustCards: [
       {
         icon: "clipboard",
@@ -3227,7 +3227,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Elevations, rooms, and gates walked in daylight. Licensed, insured closeout — LANEHHB7912R — same as every other Lake Tapps-area job.",
+        body: "Elevations, rooms, and gates walked in daylight. Licensed, insured closeout — LANEHHB791R2 — same as every other Lake Tapps-area job.",
       },
     ],
     attractions: [
@@ -3321,7 +3321,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
     introLead:
       "Ponderosa Estates’ working streets sit south of SR 410 and west of 214th Avenue E: 101st Street E, 104th Street E, 203rd Avenue E, LaRita Drive E, and La Paloma Drive E, reached from South Prairie Road E onto 202nd Avenue E. Bonanza Development Company platted 329 lots around a centralized lagoon and park in the mid-1960s. The neighborhood’s own history is that the 1992 road district brought those streets to county standard — storm sewers, two retention ponds, regraded hills — and Pierce County now owns and maintains them. That is a different geometry than Prairie Ridge’s 128th Street E / 215th Avenue E CDP grid, and it is not Quiet Water’s 2004 wetland PDD east of 214th at 29th–40th Street E.",
     introBody:
-      "Lane Home & Business Services LLC estimates Ponderosa Estates jobs from a Lake Tapps base with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a house count on 101st Street E or claim we stained the lagoon-side common park. We will walk your 1960s siding, manufactured-home skirt or later stick-built elevation, pond-facing deck, and occupied interiors honestly, then send structural questions to Pierce County Planning & Public Works and exterior-change questions to PEHOA when the lot is in the association. Membership followed resale after 1992; we confirm the file from the address instead of assuming every original owner is in the same packet. We are not building a separate LaRita, La Paloma, Cedarview, or South Prairie page. Those names sit on this corridor or next to it.",
+      "Lane Home & Business Services LLC estimates Ponderosa Estates jobs from a Lake Tapps base with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a house count on 101st Street E or claim we stained the lagoon-side common park. We will walk your 1960s siding, manufactured-home skirt or later stick-built elevation, pond-facing deck, and occupied interiors honestly, then send structural questions to Pierce County Planning & Public Works and exterior-change questions to PEHOA when the lot is in the association. Membership followed resale after 1992; we confirm the file from the address instead of assuming every original owner is in the same packet. We are not building a separate LaRita, La Paloma, Cedarview, or South Prairie page. Those names sit on this corridor or next to it.",
     trustCards: [
       {
         icon: "clipboard",
@@ -3447,7 +3447,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Elevations, rooms, and gates walked in daylight. Licensed, insured closeout — LANEHHB7912R — same as every other Lake Tapps-area job.",
+        body: "Elevations, rooms, and gates walked in daylight. Licensed, insured closeout — LANEHHB791R2 — same as every other Lake Tapps-area job.",
       },
     ],
     attractions: [
@@ -3537,7 +3537,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
     introLead:
       "Sky Island sits on the hillside above the valley in Bonney Lake, and its homes are known for Mount Rainier and valley views. That exposure is the practical story for a painter: view-facing elevations take more weather than a sheltered cul-de-sac, and the shaded sides of the same house stay damp and grow mildew. The community was built in phases. The association’s own records refer to numbered divisions, so siding, trim, and paint systems change from one street to the next.",
     introBody:
-      "Lane Home & Business Services LLC estimates Sky Island jobs from a Lake Tapps base with licensed, insured standards (LANEHHB7912R). We do not claim a house count on Sky Island Drive E or a project at a specific address. We walk your elevations, deck, and rooms, tell you what is soft or failing, and say plainly when a question belongs to the Sky Island HOA or the City of Bonney Lake Permit Center. That includes exterior colors, fences, and any deck that is attached, elevated, or large.",
+      "Lane Home & Business Services LLC estimates Sky Island jobs from a Lake Tapps base with licensed, insured standards (LANEHHB791R2). We do not claim a house count on Sky Island Drive E or a project at a specific address. We walk your elevations, deck, and rooms, tell you what is soft or failing, and say plainly when a question belongs to the Sky Island HOA or the City of Bonney Lake Permit Center. That includes exterior colors, fences, and any deck that is attached, elevated, or large.",
     trustCards: [
       {
         icon: "clipboard",
@@ -3663,7 +3663,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Elevations, rooms, and gates are walked in daylight. Licensed, insured closeout, LANEHHB7912R, same as every other Lake Tapps-area job.",
+        body: "Elevations, rooms, and gates are walked in daylight. Licensed, insured closeout, LANEHHB791R2, same as every other Lake Tapps-area job.",
       },
     ],
     attractions: [
@@ -3757,7 +3757,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
     introLead:
       "Ridge at Lake Tapps is a City of Bonney Lake production-home pocket on 78th Street Court E and 202nd Avenue E — two-story D.R. Horton plans from 2013 and 2014, curb-and-sidewalk streets, and fully fenced yards on lots around five thousand square feet. That is a different painting problem than a waterfront bulkhead or a 1960s acreage street. Close neighbors mean wash water, ladders, and color have to stay on your lot. Collector grit from West Tapps Highway E and weekend traffic toward Allan Yorke Park sit on the same elevations that stay damp on the north side.",
     introBody:
-      "Lane Home & Business Services LLC estimates Ridge at Lake Tapps jobs from a Lake Tapps base with licensed, insured standards (LANEHHB7912R). We do not claim a house count on 78th Street Court E or a project at a specific address. We walk your elevations, fence, patio, and rooms, tell you what is soft or failing, and say plainly when a question belongs to The Ridge At Lake Tapps Homeowners Association or the City of Bonney Lake Permit Center. That includes exterior colors, fence replacements, and any deck or patio cover that is attached, elevated, or large. Church Lake Road E is only the drive in from Veterans Memorial Drive E — it is not this neighborhood, and we are not writing a Church Lake page.",
+      "Lane Home & Business Services LLC estimates Ridge at Lake Tapps jobs from a Lake Tapps base with licensed, insured standards (LANEHHB791R2). We do not claim a house count on 78th Street Court E or a project at a specific address. We walk your elevations, fence, patio, and rooms, tell you what is soft or failing, and say plainly when a question belongs to The Ridge At Lake Tapps Homeowners Association or the City of Bonney Lake Permit Center. That includes exterior colors, fence replacements, and any deck or patio cover that is attached, elevated, or large. Church Lake Road E is only the drive in from Veterans Memorial Drive E — it is not this neighborhood, and we are not writing a Church Lake page.",
     trustCards: [
       {
         icon: "clipboard",
@@ -3883,7 +3883,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Elevations, rooms, and fence lines are walked in daylight. Licensed, insured closeout, LANEHHB7912R, same as every other Lake Tapps-area job.",
+        body: "Elevations, rooms, and fence lines are walked in daylight. Licensed, insured closeout, LANEHHB791R2, same as every other Lake Tapps-area job.",
       },
     ],
     attractions: [
@@ -3977,7 +3977,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
     introLead:
       "Falling Water sits south of Rhodes Lake Road E in Bonney Lake, on the hillside reached from Rhodes Lake Road E. The living streets are Falling Water Boulevard E, 126th Street E, 126th Street Court E, 127th Street Court E, 122nd Street Court E, Falling Water Place E, and 173rd Avenue E. The association incorporated in 2013, and KB Home lists a sales office for its Falling Water community at 17248 127th Street Court E, so siding, trim, and paint systems change from an earlier court to a house that just closed. View lots take weather. Greenbelt lots stay damp. That mix is the painting story, not a one-coat suburban shortcut.",
     introBody:
-      "Lane Home & Business Services LLC estimates Falling Water jobs from a Lake Tapps base with licensed, insured standards (LANEHHB7912R). Lane Vanderwaal will not invent a house count on Falling Water Boulevard E or claim we painted a model on 127th Street Court E. We walk your elevations, deck, and rooms, tell you what is soft or chalking, and say plainly when a question belongs to Falling Water Owners Association or the City of Bonney Lake Permit Center. That includes exterior colors, fences, and any deck that is attached, elevated, or large. We are not building a Tehaleh page, a Fennel Creek page, or a 126th Street page. Those corridors are already spoken for here or on the Victor Falls and Sky Island pages.",
+      "Lane Home & Business Services LLC estimates Falling Water jobs from a Lake Tapps base with licensed, insured standards (LANEHHB791R2). Lane Vanderwaal will not invent a house count on Falling Water Boulevard E or claim we painted a model on 127th Street Court E. We walk your elevations, deck, and rooms, tell you what is soft or chalking, and say plainly when a question belongs to Falling Water Owners Association or the City of Bonney Lake Permit Center. That includes exterior colors, fences, and any deck that is attached, elevated, or large. We are not building a Tehaleh page, a Fennel Creek page, or a 126th Street page. Those corridors are already spoken for here or on the Victor Falls and Sky Island pages.",
     trustCards: [
       {
         icon: "clipboard",
@@ -4103,7 +4103,7 @@ export const lakeTappsNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Elevations, rooms, and the street in front of the house are walked in daylight. Licensed, insured closeout, LANEHHB7912R, same as every other Lake Tapps-area job.",
+        body: "Elevations, rooms, and the street in front of the house are walked in daylight. Licensed, insured closeout, LANEHHB791R2, same as every other Lake Tapps-area job.",
       },
     ],
     attractions: [

@@ -51,7 +51,7 @@ export const enumclawNeighborhoods: Neighborhood[] = [
     introLead:
       "Enumclaw’s downtown is still a working commercial core, not a themed replica. Shop owners and upstairs residents share alleys, parking, and weather that drives rain sideways off the plateau. A sloppy exterior is visible from the sidewalk the same day.",
     introBody:
-      "Lane Home & Business Services LLC works Enumclaw from a Lake Tapps base — close enough for real follow-up, licensed as LANEHHB7912R. Lane Vanderwaal will not pretend we painted every Cole Street facade. We will schedule around open hours, protect sidewalks, and repair trim before coatings on older downtown wood.",
+      "Lane Home & Business Services LLC works Enumclaw from a Lake Tapps base — close enough for real follow-up, licensed as LANEHHB791R2. Lane Vanderwaal will not pretend we painted every Cole Street facade. We will schedule around open hours, protect sidewalks, and repair trim before coatings on older downtown wood.",
     trustCards: [
       {
         icon: "car",
@@ -691,7 +691,7 @@ export const enumclawNeighborhoods: Neighborhood[] = [
     introLead:
       "King County’s Osceola Loop Heritage Corridor still traces Porter’s Prairie: SE 448th Street east from 196th Avenue SE, south on 244th Avenue SE, west on SE 456th Way, and back north on 196th. Houses here sit on dairy- and horse-era lots with Rainier-facing fields, gravel drives, and shops that are not the same scope as the house. Wind-driven rain and UV find thin paint faster than they do on a sheltered in-town cul-de-sac.",
     introBody:
-      "Lane Home & Business Services LLC estimates Osceola jobs from Lake Tapps with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a farm-road portfolio or claim a named house on 220th Avenue SE. We will walk your trim, fence posts, and outbuilding siding honestly, then tell you whether the parcel is likely city or King County before anyone talks color.",
+      "Lane Home & Business Services LLC estimates Osceola jobs from Lake Tapps with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a farm-road portfolio or claim a named house on 220th Avenue SE. We will walk your trim, fence posts, and outbuilding siding honestly, then tell you whether the parcel is likely city or King County before anyone talks color.",
     trustCards: [
       {
         icon: "clipboard",
@@ -817,7 +817,7 @@ export const enumclawNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Elevations and gates walked in daylight. Licensed, insured closeout — LANEHHB7912R.",
+        body: "Elevations and gates walked in daylight. Licensed, insured closeout — LANEHHB791R2.",
       },
     ],
     attractions: [
@@ -910,7 +910,7 @@ export const enumclawNeighborhoods: Neighborhood[] = [
     introLead:
       "Elk Meadows I and II sit inside the City of Enumclaw’s Holdener Farm Planned Unit Development. Phase I design standards, adopted in June 2002, still apply to these plats and to Suntop Division I next door. Lots on Riggs Drive E, Bondgard Ave E, Bruhn Lane N, Petersen Drive E, and Sigrist Drive E sit closer together than plateau farm parcels. Side yards, street trees, and HOA sightlines mean wash runoff and trailer placement matter as much as the color chip.",
     introBody:
-      "Lane Home & Business Services LLC covers Enumclaw from Lake Tapps. Lane Vanderwaal will not invent a house count on Bondgard Avenue. We will review your HOA packet and the city’s Holdener Farm PUD guidelines when you have them, keep trailers off sidewalks, and prep 2000s siding so an approved color actually lasts through wind-driven rain. Licensed work — LANEHHB7912R — with occupied-home protection as the default. Southwood Elementary on McDougall Avenue and Enumclaw High on Semanski Street change where a trailer can sit on Warner Avenue and Suntop Boulevard N. That is a school-and-sidewalk problem, not a downtown facade schedule and not a creek-lot moss slogan.",
+      "Lane Home & Business Services LLC covers Enumclaw from Lake Tapps. Lane Vanderwaal will not invent a house count on Bondgard Avenue. We will review your HOA packet and the city’s Holdener Farm PUD guidelines when you have them, keep trailers off sidewalks, and prep 2000s siding so an approved color actually lasts through wind-driven rain. Licensed work — LANEHHB791R2 — with occupied-home protection as the default. Southwood Elementary on McDougall Avenue and Enumclaw High on Semanski Street change where a trailer can sit on Warner Avenue and Suntop Boulevard N. That is a school-and-sidewalk problem, not a downtown facade schedule and not a creek-lot moss slogan.",
     trustCards: [
       {
         icon: "clipboard",
@@ -1036,7 +1036,7 @@ export const enumclawNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "You walk elevations and rooms with us. Licensed, insured closeout — LANEHHB7912R.",
+        body: "You walk elevations and rooms with us. Licensed, insured closeout — LANEHHB791R2.",
       },
     ],
     attractions: [
@@ -1126,7 +1126,7 @@ export const enumclawNeighborhoods: Neighborhood[] = [
     introLead:
       "Locals still call this Krain Corner: the light at State Route 169 and SE 400th Street, the inn at 39929 264th Avenue SE, and the pasture cemetery a half-mile west at SE 400th and 254th Avenue SE. Houses along SE 400th Street, SE 400th Way, 264th Avenue SE, and 272nd Avenue SE sit on working acreage — 1920s farmhouses, later ramblers, shops, and horse fence — not sidewalk lots. Porter Street in town becomes 264th as it runs north; that is a different geometry than Osceola’s south-loop farm grid on SE 448th and SE 456th Way, and it is not Boise Creek’s park-adjacent yards.",
     introBody:
-      "Lane Home & Business Services LLC estimates Krain jobs from Lake Tapps with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a house count on 264th Avenue SE or claim we painted the inn. We will walk your trim, highway-facing siding, and outbuilding boards honestly, then tell you whether the parcel is King County before anyone talks color. Wabash is the older name you still hear east along 400th toward Veazie-Cumberland Road; it is the same corridor on this page, not a second neighborhood route.",
+      "Lane Home & Business Services LLC estimates Krain jobs from Lake Tapps with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a house count on 264th Avenue SE or claim we painted the inn. We will walk your trim, highway-facing siding, and outbuilding boards honestly, then tell you whether the parcel is King County before anyone talks color. Wabash is the older name you still hear east along 400th toward Veazie-Cumberland Road; it is the same corridor on this page, not a second neighborhood route.",
     trustCards: [
       {
         icon: "clipboard",
@@ -1252,7 +1252,7 @@ export const enumclawNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Elevations and gates walked in daylight. Licensed, insured closeout — LANEHHB7912R.",
+        body: "Elevations and gates walked in daylight. Licensed, insured closeout — LANEHHB791R2.",
       },
     ],
     attractions: [
@@ -1344,7 +1344,7 @@ export const enumclawNeighborhoods: Neighborhood[] = [
     introLead:
       "Locals still call this Cumberland: the 1893 mining camp F.X. Schriner named for the Appalachian coal country, the 1893 hotel block now the City Hall Saloon at 35317 314th Way SE, and the grocery Joe and Elizabeth Paschich opened in 1916. Houses along 314th Way SE, 312th Way SE (the old Fallows Avenue), 310th Avenue SE, Cumberland Way SE, and the SE 352nd–356th grid sit under trees at about 850 feet — late-19th-century and early-20th-century stock mixed with later ramblers and a few newer roofs — not Cole Street storefronts and not Osceola’s south-loop farm grid on SE 448th. Veazie-Cumberland Road is Weatherly Avenue on the old plat; it is the working spine to Deep Lake on the south and the Green River gorge on the north.",
     introBody:
-      "Lane Home & Business Services LLC estimates Cumberland jobs from Lake Tapps with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a house count on 314th Way SE or claim we painted the saloon. We will walk your trim, north-wall mildew, and outbuilding boards honestly, then tell you the parcel is King County before anyone talks color. Veazie is the older name you still hear on the road west toward SE 400th; it is the approach corridor on this page, not a second neighborhood route. Kanaskat and Palmer sit farther up Cumberland-Kanaskat Road — same drainage, different hamlets, not separate Lane HBS pages.",
+      "Lane Home & Business Services LLC estimates Cumberland jobs from Lake Tapps with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a house count on 314th Way SE or claim we painted the saloon. We will walk your trim, north-wall mildew, and outbuilding boards honestly, then tell you the parcel is King County before anyone talks color. Veazie is the older name you still hear on the road west toward SE 400th; it is the approach corridor on this page, not a second neighborhood route. Kanaskat and Palmer sit farther up Cumberland-Kanaskat Road — same drainage, different hamlets, not separate Lane HBS pages.",
     trustCards: [
       {
         icon: "clipboard",
@@ -1470,7 +1470,7 @@ export const enumclawNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Elevations walked in daylight. Licensed, insured closeout — LANEHHB7912R — same as every other Enumclaw-area job.",
+        body: "Elevations walked in daylight. Licensed, insured closeout — LANEHHB791R2 — same as every other Enumclaw-area job.",
       },
     ],
     attractions: [
@@ -1563,7 +1563,7 @@ export const enumclawNeighborhoods: Neighborhood[] = [
     introLead:
       "Newaukum Creek rises on Boise Ridge and crosses the Enumclaw Plateau before turning northwest toward the Green River. Houses on SE 424th Street, SE 422nd Street, SE 425th Street, 252nd Way SE, 254th Avenue SE, and 262nd Avenue SE sit in that meander — farmhouses, later ramblers, shops, and horse fence with the creek in the drainage, not a downtown alley. Big Spring Creek joins the mainstem west of 264th; King County’s Big Spring/Newaukum Creek Natural Area is the public woods on that confluence, not a city playfield. Shade and wet ground keep north siding and fence posts damp longer than a bare Mud Mountain pasture, while open elevations still take plateau wind.",
     introBody:
-      "Lane Home & Business Services LLC estimates Newaukum Creek jobs from Lake Tapps with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a house count on SE 424th or claim we coated a named farm along 254th. We will walk your trim, creek-facing siding, and outbuilding boards honestly, then tell you whether the parcel is city or King County before anyone talks color. This is not Krain Corner at SR 169 and SE 400th, not Osceola’s south-loop grid on SE 448th and SE 456th Way, and not Boise Creek Park on the White River side of town.",
+      "Lane Home & Business Services LLC estimates Newaukum Creek jobs from Lake Tapps with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a house count on SE 424th or claim we coated a named farm along 254th. We will walk your trim, creek-facing siding, and outbuilding boards honestly, then tell you whether the parcel is city or King County before anyone talks color. This is not Krain Corner at SR 169 and SE 400th, not Osceola’s south-loop grid on SE 448th and SE 456th Way, and not Boise Creek Park on the White River side of town.",
     trustCards: [
       {
         icon: "droplets",
@@ -1689,7 +1689,7 @@ export const enumclawNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Elevations and gates walked in daylight. Licensed, insured closeout — LANEHHB7912R.",
+        body: "Elevations and gates walked in daylight. Licensed, insured closeout — LANEHHB791R2.",
       },
     ],
     attractions: [
@@ -1783,7 +1783,7 @@ export const enumclawNeighborhoods: Neighborhood[] = [
     introLead:
       "SE Mud Mountain Road is the working driveway for acreage houses, shops, and a few White River lots — and it is also the public approach to Mud Mountain Dam Park and the south trailhead for Pinnacle Peak Park. That is a different job than Osceola’s SE 448th / SE 456th Way heritage loop, and it is not the generic “plateau lot” page. Siding picks up film from 410 and recreation weekends; river elevations stay wet; open pasture walls take wind off the cone locals call Mount Peak, Mount Pete, or Pinnacle Peak.",
     introBody:
-      "Lane Home & Business Services LLC estimates Mud Mountain jobs from Lake Tapps with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a house count on SE Mud Mountain Road or claim we painted a named river deck. We will walk your trim, shop siding, and fence posts honestly, then tell you the parcel is almost certainly King County before anyone talks color. The north side of the cone — Cal Magnusson at 276th Avenue SE and SE 472nd Street, off 284th Avenue SE — is the Mount Peak neighborhood, not this dam-road page. The south trailhead near SE 481st Street stays here. We are not building a separate Suntop page. This is also not Greenwater — the Pierce County highway hamlet at the Greenwater and White River confluence farther east on SR 410.",
+      "Lane Home & Business Services LLC estimates Mud Mountain jobs from Lake Tapps with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a house count on SE Mud Mountain Road or claim we painted a named river deck. We will walk your trim, shop siding, and fence posts honestly, then tell you the parcel is almost certainly King County before anyone talks color. The north side of the cone — Cal Magnusson at 276th Avenue SE and SE 472nd Street, off 284th Avenue SE — is the Mount Peak neighborhood, not this dam-road page. The south trailhead near SE 481st Street stays here. We are not building a separate Suntop page. This is also not Greenwater — the Pierce County highway hamlet at the Greenwater and White River confluence farther east on SR 410.",
     trustCards: [
       {
         icon: "car",
@@ -1909,7 +1909,7 @@ export const enumclawNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Punch list in daylight — house, shop, and gates. Licensed, insured closeout — LANEHHB7912R — same as every other Enumclaw job.",
+        body: "Punch list in daylight — house, shop, and gates. Licensed, insured closeout — LANEHHB791R2 — same as every other Enumclaw job.",
       },
     ],
     attractions: [
@@ -2003,7 +2003,7 @@ export const enumclawNeighborhoods: Neighborhood[] = [
     introLead:
       "Greenwater is a small unincorporated census place — about ninety-five people in 2020 — at the meeting of the Greenwater and White Rivers. The working addresses are SR 410 East, Riverview Drive, and 582nd Court E. Federation Forest State Park sits west on the same highway at 49201 Highway 410 East. Pierce County Fire District 26’s Station 1 is at 59705 SR 410 East. That is a different geometry than Mud Mountain’s SE Mud Mountain Road to the U.S. Army Corps dam, and it is not Crystal Mountain’s ski village farther up the pass.",
     introBody:
-      "Lane Home & Business Services LLC estimates Greenwater jobs from a Lake Tapps base with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a cabin count on Riverview Drive or claim we painted the Catherine Montgomery Interpretive Center. We will walk your siding, river deck, and occupied interiors honestly, then send structural questions to Pierce County — or King County if the parcel actually sits west of the county line. Crystal River Ranch, four miles east on Forest Service Road 74 / Crystal River Ranch Road, is a 1973 Quadrant community of about 240 homesites with its own HOA at 62201 Meadow Way East. We are not building a separate Crystal River Ranch, Crystal Villages, Crystal Mountain, Federation Forest, or Riverview Drive page. Those places sit on this corridor.",
+      "Lane Home & Business Services LLC estimates Greenwater jobs from a Lake Tapps base with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a cabin count on Riverview Drive or claim we painted the Catherine Montgomery Interpretive Center. We will walk your siding, river deck, and occupied interiors honestly, then send structural questions to Pierce County — or King County if the parcel actually sits west of the county line. Crystal River Ranch, four miles east on Forest Service Road 74 / Crystal River Ranch Road, is a 1973 Quadrant community of about 240 homesites with its own HOA at 62201 Meadow Way East. We are not building a separate Crystal River Ranch, Crystal Villages, Crystal Mountain, Federation Forest, or Riverview Drive page. Those places sit on this corridor.",
     trustCards: [
       {
         icon: "car",
@@ -2129,7 +2129,7 @@ export const enumclawNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Elevations, rooms, and gates walked in daylight. Licensed, insured closeout — LANEHHB7912R — same as every other Enumclaw-area job.",
+        body: "Elevations, rooms, and gates walked in daylight. Licensed, insured closeout — LANEHHB791R2 — same as every other Enumclaw-area job.",
       },
     ],
     attractions: [
@@ -2223,7 +2223,7 @@ export const enumclawNeighborhoods: Neighborhood[] = [
     introLead:
       "Locals call this cone Mount Peak, Mount Pete, or Pinnacle Peak. King County’s Pinnacle Peak Park is the forested knob one mile southeast of downtown Enumclaw, surrounded by farmland with the White River valley to the east. The Cal Magnusson Trail starts at the corner of 276th Avenue SE and SE 472nd Street. From SR 410, the approach is south on 284th Avenue SE at the Enumclaw Expo Center — the former King County Fairgrounds at 45224 284th Avenue SE — then west on SE 472nd Street. USGS lists the summit at 1,801 feet. This is the Enumclaw cone, not the Pinnacle Peak in Mount Rainier’s Tatoosh Range, and it is not Osceola’s heritage loop on SE 448th Street and SE 456th Way.",
     introBody:
-      "Lane Home & Business Services LLC estimates Mount Peak jobs from Lake Tapps with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a house count on SE 472nd Street or claim we painted a named pasture fence. We will walk your siding, shop wood, and fence posts honestly, then tell you whether the parcel is King County or the City of Enumclaw before anyone talks color. The south trailhead on SE Mud Mountain Road near SE 481st Street stays with Mud Mountain. We are not building a separate Cal Magnusson, 284th Avenue, or Expo Center page. Those places sit on this approach. This is also not Greenwater, the Pierce County highway hamlet farther east on SR 410.",
+      "Lane Home & Business Services LLC estimates Mount Peak jobs from Lake Tapps with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a house count on SE 472nd Street or claim we painted a named pasture fence. We will walk your siding, shop wood, and fence posts honestly, then tell you whether the parcel is King County or the City of Enumclaw before anyone talks color. The south trailhead on SE Mud Mountain Road near SE 481st Street stays with Mud Mountain. We are not building a separate Cal Magnusson, 284th Avenue, or Expo Center page. Those places sit on this approach. This is also not Greenwater, the Pierce County highway hamlet farther east on SR 410.",
     trustCards: [
       {
         icon: "wind",
@@ -2349,7 +2349,7 @@ export const enumclawNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Punch list in daylight — house, shop, and gates. Licensed, insured closeout — LANEHHB7912R — same as every other Enumclaw job.",
+        body: "Punch list in daylight — house, shop, and gates. Licensed, insured closeout — LANEHHB791R2 — same as every other Enumclaw job.",
       },
     ],
     attractions: [
@@ -2442,7 +2442,7 @@ export const enumclawNeighborhoods: Neighborhood[] = [
     introLead:
       "Rainier Trails is a residential community inside Enumclaw city limits. Public plat and listing records refer to it in numbered divisions, such as Rainier Trails Division 1 and Division II, and the homes we found listed on Garland Place and Wetherbee Lane carry mid-1990s build years. The City of Enumclaw’s park amenities list shows Rainier Trails Park at 3450 Hamilton Place at 3.6 acres. We treat the listing-based details as secondary information and confirm the real condition of your house on site.",
     introBody:
-      "Lane Home & Business Services LLC estimates Rainier Trails jobs from Lake Tapps with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a house count on Hamilton Place or claim we painted a named house in the neighborhood. We will walk your siding, trim, deck, and fence honestly, tell you whether the city’s permit rules apply, and plan the work around your household. Rainier Trails is in town, so it is not the farmland-and-trailhead work of Mount Peak and it is not the Holdener Farm PUD color-standard question that comes with Elk Meadows.",
+      "Lane Home & Business Services LLC estimates Rainier Trails jobs from Lake Tapps with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a house count on Hamilton Place or claim we painted a named house in the neighborhood. We will walk your siding, trim, deck, and fence honestly, tell you whether the city’s permit rules apply, and plan the work around your household. Rainier Trails is in town, so it is not the farmland-and-trailhead work of Mount Peak and it is not the Holdener Farm PUD color-standard question that comes with Elk Meadows.",
     trustCards: [
       {
         icon: "clipboard",
@@ -2568,7 +2568,7 @@ export const enumclawNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Elevations, rooms, and gates are walked in daylight. Licensed, insured closeout, LANEHHB7912R, same as every other Enumclaw job.",
+        body: "Elevations, rooms, and gates are walked in daylight. Licensed, insured closeout, LANEHHB791R2, same as every other Enumclaw job.",
       },
     ],
     attractions: [
