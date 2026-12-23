@@ -183,7 +183,7 @@ export const covingtonNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Licensed closeout — LANEHHB7912R.",
+        body: "Licensed closeout — LANEHHB791R2.",
       },
     ],
     attractions: [
@@ -697,7 +697,7 @@ export const covingtonNeighborhoods: Neighborhood[] = [
     introLead:
       "Lots along 180th Ave SE, SE 267th Street, Timberlane Drive, and 186th Ave SE sit against Jenkins Creek, Spring Pond, oak-prairie remnants, and the boardwalk that now opens off Wax Road. That microclimate is wetland and park edge — moss on fences, film on fascia, and posts in saturated soil. It is not Lake Sawyer splash, and it is not the same problem as a dry arterial storefront on SE 272nd. The 180th Avenue SE that feeds this park at SE 267th is not Tahoma Crest’s 24-home pocket at 181st Place SE and SE 242nd, a mile-plus north by Covington Community Park.",
     introBody:
-      "Lane Home & Business Services LLC covers Covington from Lake Tapps. Lane Vanderwaal will not invent a house count on Timberlane Drive. We will wash, repair soft trim, and wait for dry windows that are shorter here than on an open Maple Hills elevation. School mornings at Jenkins Creek Elementary change where a trailer can sit. Weekend park traffic on 180th and Wax Road is real now that the entrance is no longer a secret. Licensed work — LANEHHB7912R — with occupied-home protection as the default.",
+      "Lane Home & Business Services LLC covers Covington from Lake Tapps. Lane Vanderwaal will not invent a house count on Timberlane Drive. We will wash, repair soft trim, and wait for dry windows that are shorter here than on an open Maple Hills elevation. School mornings at Jenkins Creek Elementary change where a trailer can sit. Weekend park traffic on 180th and Wax Road is real now that the entrance is no longer a secret. Licensed work — LANEHHB791R2 — with occupied-home protection as the default.",
     trustCards: [
       {
         icon: "waves",
@@ -823,7 +823,7 @@ export const covingtonNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB7912R — same as every other Covington job.",
+        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB791R2 — same as every other Covington job.",
       },
     ],
     attractions: [
@@ -917,7 +917,7 @@ export const covingtonNeighborhoods: Neighborhood[] = [
     introLead:
       "Covington grew as an auto-oriented retail hub. The elevations that face SE 272nd, Wax Road, and Covington Way take road film, wet winters, and UV on parking-lot walls. Just off the corridor — SE 271st Street at City Hall, 164th Avenue by the library, and the residential streets around Town Center Lawn — houses and apartments still need occupied-home interiors. Prep here is washing grit and staging around customers, not fighting creek shade or a lake dock. The Wax Road / 180th Avenue SE that serves this core at SE 272nd is not Tahoma Crest’s 24-home sidewalk pocket at 181st Place SE and SE 244th, next to Covington Community Park. 164th Avenue SE north of Kent-Kangley around SE 267th Place is [Highpointe](/service-areas/covington/highpointe) — a 1990s HOA next to Kentwood High — not this downtown stall row.",
     introBody:
-      "Lane Home & Business Services LLC covers Covington from Lake Tapps. Lane Vanderwaal will not invent a storefront count on 164th Avenue SE. We will schedule around open hours, keep sidewalks and stall rows usable, and repair trim before coatings on older commercial wood and tired 1980s–2000s house elevations. Licensed work — LANEHHB7912R — with the same occupied-space discipline we use on a family kitchen. Town Center Lawn event days and Cedar Heights traffic on SE 272nd change where a trailer can sit. We plan for that instead of treating downtown like a quiet cul-de-sac.",
+      "Lane Home & Business Services LLC covers Covington from Lake Tapps. Lane Vanderwaal will not invent a storefront count on 164th Avenue SE. We will schedule around open hours, keep sidewalks and stall rows usable, and repair trim before coatings on older commercial wood and tired 1980s–2000s house elevations. Licensed work — LANEHHB791R2 — with the same occupied-space discipline we use on a family kitchen. Town Center Lawn event days and Cedar Heights traffic on SE 272nd change where a trailer can sit. We plan for that instead of treating downtown like a quiet cul-de-sac.",
     trustCards: [
       {
         icon: "car",
@@ -1043,7 +1043,7 @@ export const covingtonNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "You (or your tenant) walk it with us. Licensed, insured closeout — LANEHHB7912R.",
+        body: "You (or your tenant) walk it with us. Licensed, insured closeout — LANEHHB791R2.",
       },
     ],
     attractions: [
@@ -1136,7 +1136,7 @@ export const covingtonNeighborhoods: Neighborhood[] = [
     introLead:
       "Homes along 212th Ave SE, 214th Ave SE, 210th Ave SE, and SE 268th Court sit on a kettle lake with no public beach. Pipe Lake drains through a short canal into Lake Lucerne, which sits entirely in Maple Valley. The shoreline is private property on both sides, so decks, docks, and north elevations stay close to the water and to each other. That is a different moisture and staging problem than Lake Sawyer Regional Park or the city swim beach at Lake Wilderness.",
     introBody:
-      "Lane Home & Business Services LLC estimates Pipe Lake jobs from Lake Tapps with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a house count on 212th Ave SE or claim a dock résumé. We will walk trim, rails, and occupied interiors honestly, then ask which city the parcel sits in before anyone talks structure. Covington-side addresses often run on Kent School District time. Maple Valley-side lots across the same water can be a different building desk — and the large private-road HOA south of Lake Lucerne is covered on the Cherokee Bay page, not here. Prep still starts the same way: wash, repair, prime, then coat.",
+      "Lane Home & Business Services LLC estimates Pipe Lake jobs from Lake Tapps with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a house count on 212th Ave SE or claim a dock résumé. We will walk trim, rails, and occupied interiors honestly, then ask which city the parcel sits in before anyone talks structure. Covington-side addresses often run on Kent School District time. Maple Valley-side lots across the same water can be a different building desk — and the large private-road HOA south of Lake Lucerne is covered on the Cherokee Bay page, not here. Prep still starts the same way: wash, repair, prime, then coat.",
     trustCards: [
       {
         icon: "waves",
@@ -1262,7 +1262,7 @@ export const covingtonNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB7912R — same as every other Covington job.",
+        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB791R2 — same as every other Covington job.",
       },
     ],
     attractions: [
@@ -1356,7 +1356,7 @@ export const covingtonNeighborhoods: Neighborhood[] = [
     introLead:
       "Covington’s comprehensive-plan maps treat the Soos Creek trail and parkland as the city’s western boundary. Lots along 148th Ave SE, SE 256th Street, SE 266th Street, 152nd Ave SE, and 156th Ave SE sit against a paved regional path, a parallel horse trail, and a salmon stream that stays wet after rain. That is a different problem than Jenkins Creek Park’s boardwalk on 180th, and it is not Lake Sawyer splash. Weekend walkers, bikes, and riders use the same streets we need for a trailer.",
     introBody:
-      "Lane Home & Business Services LLC covers Covington from Lake Tapps. Lane Vanderwaal will not invent a house count on 148th Ave SE, and this page is not the Kent East Hill pocket around Soos Creek Elementary on SE 218th Place. We work the Covington-side trail edge: wash, repair soft trim, and wait for dry windows that are shorter here than on an open arterial wall. School mornings at Covington Elementary (25811 156th Ave SE) change where a trailer can sit. Licensed work — LANEHHB7912R — with occupied-home protection as the default. If the parcel is just west of the city line, we say so on the estimate instead of assuming every address is Covington Building.",
+      "Lane Home & Business Services LLC covers Covington from Lake Tapps. Lane Vanderwaal will not invent a house count on 148th Ave SE, and this page is not the Kent East Hill pocket around Soos Creek Elementary on SE 218th Place. We work the Covington-side trail edge: wash, repair soft trim, and wait for dry windows that are shorter here than on an open arterial wall. School mornings at Covington Elementary (25811 156th Ave SE) change where a trailer can sit. Licensed work — LANEHHB791R2 — with occupied-home protection as the default. If the parcel is just west of the city line, we say so on the estimate instead of assuming every address is Covington Building.",
     trustCards: [
       {
         icon: "waves",
@@ -1482,7 +1482,7 @@ export const covingtonNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB7912R — same as every other Covington job.",
+        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB791R2 — same as every other Covington job.",
       },
     ],
     attractions: [
@@ -1576,7 +1576,7 @@ export const covingtonNeighborhoods: Neighborhood[] = [
     introLead:
       "The census name is Lake Morton-Berrydale: the 66-acre lake in the east, encircled by East Lake Morton Drive SE and West Lake Morton Drive SE, and the older Berrydale hamlet in the northwest against State Route 18. Kent-Black Diamond Road SE is the spine. Grass Lake Elementary sits at 28700 191st Place SE inside the CDP — 191st Place SE, 190th Avenue SE, and 196th Avenue SE are school streets, not Covington Woods cul-de-sacs. The public water is a small WDFW gravel ramp and toilet on the northwest shore, open year-round; the rest of the shoreline is private. That is a different geometry than Lake Sawyer Regional Park, Pipe Lake’s no-ramp canal lots, or the Soos Creek Trail edge on 148th Avenue SE.",
     introBody:
-      "Lane Home & Business Services LLC estimates Lake Morton-Berrydale jobs from Lake Tapps with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a house count on Lake Morton Drive or claim we stained the WDFW ramp. We will walk your trim, waterfront rails, and occupied interiors honestly, then tell you the parcel is King County before anyone talks color. Southern lots drain toward Covington Creek and Big Soos Creek; that moisture is creek-bottom shade, not the city’s western trail page. Berrydale, Lake Holm to the south, and Winterwood-style plats stay on this page — they are not separate neighborhood routes.",
+      "Lane Home & Business Services LLC estimates Lake Morton-Berrydale jobs from Lake Tapps with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a house count on Lake Morton Drive or claim we stained the WDFW ramp. We will walk your trim, waterfront rails, and occupied interiors honestly, then tell you the parcel is King County before anyone talks color. Southern lots drain toward Covington Creek and Big Soos Creek; that moisture is creek-bottom shade, not the city’s western trail page. Berrydale, Lake Holm to the south, and Winterwood-style plats stay on this page — they are not separate neighborhood routes.",
     trustCards: [
       {
         icon: "clipboard",
@@ -1702,7 +1702,7 @@ export const covingtonNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Elevations and rails walked in daylight. Licensed, insured closeout — LANEHHB7912R — same as every other Covington-area job.",
+        body: "Elevations and rails walked in daylight. Licensed, insured closeout — LANEHHB791R2 — same as every other Covington-area job.",
       },
     ],
     attractions: [
@@ -1796,7 +1796,7 @@ export const covingtonNeighborhoods: Neighborhood[] = [
     introLead:
       "The city’s 2018 hearing described a 4.73-acre plat south of SE 240th Street, accessed by extending 181st Place SE, with water from Covington Water District and sewer from Soos Creek Water and Sewer District. KB Home finished the 24 lots around 2021: curbs, sidewalks, level fenced yards, and covered outdoor rooms. SE 242nd Street and SE 244th Street are the working addresses. Covington Community Park at 17649 SE 240th and the Aquatic Center at 18230 SE 240th sit on the next arterial. Maple View Middle School — Tahoma School District — occupies 18200 SE 240th. That is a different geometry than Jenkins Creek Park at SE 267th, and it is not the Maple Valley neighborhood named Tahoma along SE Tahoma Way. Kentwood High on 164th Avenue SE also sets a weekday stack for [Highpointe](/service-areas/covington/highpointe) — the 1990s HOA west of 164th — not this 24-home sidewalk pocket.",
     introBody:
-      "Lane Home & Business Services LLC estimates Tahoma Crest jobs from a Lake Tapps base with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a house count on 181st Place SE or claim we painted the Margaret Harto Pavilion. We will walk your 2021 siding, backyard fence, and occupied interiors honestly, then send structural questions to Covington Building and exterior-change questions to the Tahoma Crest HOA. Households here run Kent School District — Crestwood, Mattson, Kentwood — even though a Tahoma SD campus shares the SE 240th frontage. We are not building a separate Crestwood, Rainier Vista, or 181st Place page. 180th Avenue SE is a long road: this pocket uses it at SE 244th, not at the creek-park entrance a mile-plus south.",
+      "Lane Home & Business Services LLC estimates Tahoma Crest jobs from a Lake Tapps base with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a house count on 181st Place SE or claim we painted the Margaret Harto Pavilion. We will walk your 2021 siding, backyard fence, and occupied interiors honestly, then send structural questions to Covington Building and exterior-change questions to the Tahoma Crest HOA. Households here run Kent School District — Crestwood, Mattson, Kentwood — even though a Tahoma SD campus shares the SE 240th frontage. We are not building a separate Crestwood, Rainier Vista, or 181st Place page. 180th Avenue SE is a long road: this pocket uses it at SE 244th, not at the creek-park entrance a mile-plus south.",
     trustCards: [
       {
         icon: "clipboard",
@@ -1922,7 +1922,7 @@ export const covingtonNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Elevations, rooms, and gates walked in daylight. Licensed, insured closeout — LANEHHB7912R — same as every other Covington-area job.",
+        body: "Elevations, rooms, and gates walked in daylight. Licensed, insured closeout — LANEHHB791R2 — same as every other Covington-area job.",
       },
     ],
     attractions: [
@@ -2016,7 +2016,7 @@ export const covingtonNeighborhoods: Neighborhood[] = [
     introLead:
       "The city’s residential plat map labels this pocket Pioneer Ridge (High Point). The living name is Highpointe — 161st Ave SE, 161st Place SE, SE 264th Place, SE 265th Court, and the SE 267th Place entry off 164th Ave SE. Houses here went up in the mid-1990s: two-story plans, vaulted rooms, backyard decks, and an HOA that maintains common area, a sports court, and internal trails. Kentwood High School sits at 25800 164th Avenue SE, on the same collector the neighborhood uses to reach Kent-Kangley. That is a different geometry than Downtown Covington’s library-and-interchange corner at 27100 164th, and it is not Tahoma Crest’s 24-home 2021 loop on 181st Place SE.",
     introBody:
-      "Lane Home & Business Services LLC estimates Highpointe jobs from a Lake Tapps base with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a house count on 161st Ave SE or claim we painted the HOA sports court. We will walk your 1990s siding, backyard deck, and occupied interiors honestly, then send structural questions to Covington Building and exterior-change questions to Highpointe Homeowners Association. We are not building a separate Pioneer Ridge, 161st Avenue, or 164th Avenue page. Those streets sit on this corridor. Elementary assignment is parcel-specific in the Kent School District; Kentwood and Mattson are the campuses that already stack 164th.",
+      "Lane Home & Business Services LLC estimates Highpointe jobs from a Lake Tapps base with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a house count on 161st Ave SE or claim we painted the HOA sports court. We will walk your 1990s siding, backyard deck, and occupied interiors honestly, then send structural questions to Covington Building and exterior-change questions to Highpointe Homeowners Association. We are not building a separate Pioneer Ridge, 161st Avenue, or 164th Avenue page. Those streets sit on this corridor. Elementary assignment is parcel-specific in the Kent School District; Kentwood and Mattson are the campuses that already stack 164th.",
     trustCards: [
       {
         icon: "clipboard",
@@ -2142,7 +2142,7 @@ export const covingtonNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Elevations, rooms, and gates walked in daylight. Licensed, insured closeout — LANEHHB7912R — same as every other Covington-area job.",
+        body: "Elevations, rooms, and gates walked in daylight. Licensed, insured closeout — LANEHHB791R2 — same as every other Covington-area job.",
       },
     ],
     attractions: [
@@ -2236,7 +2236,7 @@ export const covingtonNeighborhoods: Neighborhood[] = [
     introLead:
       "Crystal View’s working addresses are 170th Place SE, SE 255th Place, SE 254th Place, 169th Avenue SE, and SE 256th Street. Divisions 1 and 2 recorded in 1969; Division 3 in 1970. Crystal View Park sits at 25412 170th Place SE — 2.2 acres of play structure, half-court, lawn, and woods against Little Soos Creek, near the 170th and 256th corner. Highway 18 is a short run east on SE 256th. That is a different geometry than Highpointe’s mid-1990s cul-de-sacs west of 164th, Tahoma Crest’s 24-home 2021 loop on 181st Place SE, or Downtown’s SE 272nd stall row.",
     introBody:
-      "Lane Home & Business Services LLC estimates Crystal View jobs from a Lake Tapps base with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a house count on 170th Place SE or claim we painted the park play structure. We will walk your rambler siding, fascia, and occupied interiors honestly, then send structural questions to Covington Building. Some listings here show no neighborhood association; we do not invent a palette, dues, or CCRs, and we do not use a Lake Chelan Crystal View Estates website. Crofton Heights and Shiloh Woods sit on this same corridor — we are not building those as separate pages. Crestwood Elementary at 25225 180th Avenue SE is the weekday clock; Mattson and Kentwood sit farther west on the 164th spine.",
+      "Lane Home & Business Services LLC estimates Crystal View jobs from a Lake Tapps base with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a house count on 170th Place SE or claim we painted the park play structure. We will walk your rambler siding, fascia, and occupied interiors honestly, then send structural questions to Covington Building. Some listings here show no neighborhood association; we do not invent a palette, dues, or CCRs, and we do not use a Lake Chelan Crystal View Estates website. Crofton Heights and Shiloh Woods sit on this same corridor — we are not building those as separate pages. Crestwood Elementary at 25225 180th Avenue SE is the weekday clock; Mattson and Kentwood sit farther west on the 164th spine.",
     trustCards: [
       {
         icon: "hammer",
@@ -2362,7 +2362,7 @@ export const covingtonNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Elevations, rooms, and gates walked in daylight. Licensed, insured closeout — LANEHHB7912R — same as every other Covington-area job.",
+        body: "Elevations, rooms, and gates walked in daylight. Licensed, insured closeout — LANEHHB791R2 — same as every other Covington-area job.",
       },
     ],
     attractions: [
@@ -2454,7 +2454,7 @@ export const covingtonNeighborhoods: Neighborhood[] = [
     introLead:
       "The City of Covington’s residential plat map labels this area “Wingfield (Coho Creek).” Listing records for homes on SE 261st Street name Polygon as the builder and show build years around 2012 and 2013, on lots of roughly 4,000 to 4,500 square feet with curbs and sidewalks. Listings also describe a community park, trails, and a creek within the neighborhood. We treat listing details as secondary information and confirm the real condition of your house on site.",
     introBody:
-      "Lane Home & Business Services LLC estimates Coho Creek jobs from Lake Tapps with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a house count on SE 261st Street or claim we painted a named house in the neighborhood. We will walk your siding, trim, deck, and fence honestly, flag HOA and city questions early, and plan the work around your household. Coho Creek is a newer plat than Crystal View’s late-1960s ramblers just to the north, so the prep story is different: caulk, mildew, and first-repaint decisions, not decades-old fascia rot.",
+      "Lane Home & Business Services LLC estimates Coho Creek jobs from Lake Tapps with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a house count on SE 261st Street or claim we painted a named house in the neighborhood. We will walk your siding, trim, deck, and fence honestly, flag HOA and city questions early, and plan the work around your household. Coho Creek is a newer plat than Crystal View’s late-1960s ramblers just to the north, so the prep story is different: caulk, mildew, and first-repaint decisions, not decades-old fascia rot.",
     trustCards: [
       {
         icon: "clipboard",
@@ -2580,7 +2580,7 @@ export const covingtonNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Elevations, rooms, and gates are walked in daylight. Licensed, insured closeout, LANEHHB7912R, same as every other Covington job.",
+        body: "Elevations, rooms, and gates are walked in daylight. Licensed, insured closeout, LANEHHB791R2, same as every other Covington job.",
       },
     ],
     attractions: [

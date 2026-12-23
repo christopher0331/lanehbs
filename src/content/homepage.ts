@@ -68,7 +68,7 @@ export const HOME_FAQS: FaqItem[] = [
   {
     question: "Are you licensed and insured?",
     answer:
-      "Yes. Lane Home & Business Services LLC is a licensed and insured Washington contractor. The license number on this site is LANEHHB7912R. You can verify Washington contractor registration through the Department of Labor & Industries.",
+      "Yes. Lane Home & Business Services LLC is a licensed and insured Washington contractor. The license number on this site is LANEHHB791R2. You can verify Washington contractor registration through the Department of Labor & Industries.",
   },
   {
     question: "How do I get a free estimate?",
@@ -109,7 +109,7 @@ export const HOME_FAQS: FaqItem[] = [
 
 const HOME_ARTICLE_MARKDOWN = `## A Lake Tapps contractor for homes and businesses
 
-Lane Home & Business Services LLC is a painting, remodeling, and outdoor contractor based in Lake Tapps, Washington. The company is owned by [Lane Vanderwaal](/about) and works under Washington contractor license LANEHHB7912R. Day-to-day work covers [interior painting](/services/interior-painting), [exterior painting](/services/exterior-painting), [commercial painting](/services/commercial-painting), [remodeling and renovation](/services/remodeling-renovation), [decks and fences](/services/decks-fences), and [repairs and carpentry](/services/repairs-carpentry).
+Lane Home & Business Services LLC is a painting, remodeling, and outdoor contractor based in Lake Tapps, Washington. The company is owned by [Lane Vanderwaal](/about) and works under Washington contractor license LANEHHB791R2. Day-to-day work covers [interior painting](/services/interior-painting), [exterior painting](/services/exterior-painting), [commercial painting](/services/commercial-painting), [remodeling and renovation](/services/remodeling-renovation), [decks and fences](/services/decks-fences), and [repairs and carpentry](/services/repairs-carpentry).
 
 That mix matters in Pierce and King County because a paint job often starts with failed caulk or soft trim, and a kitchen refresh often includes cabinet refinishing instead of a full gut. Homeowners and shop owners can review the full [services](/services) list, then request a [free estimate](/contact) or call (253) 414-3937. Hours published on this site are Monday through Friday, 9:00 AM to 5:00 PM.
 
@@ -129,7 +129,7 @@ If you want to see how those finishes look on real jobs, the [project gallery](/
 
 Many local kitchens start with solid boxes and worn doors. Cabinet refinishing — cleaning, sanding, priming, and a durable topcoat — is one of the most requested upgrades because it changes the room without a full replacement. That work sits next to [remodeling and renovation](/services/remodeling-renovation): kitchen refreshes, bathroom updates, room transformations, flooring installs, drywall, and finish carpentry.
 
-The point of a combined painting and general contracting team is sequencing. Demolition, carpentry, and coatings get planned so the last thing you see is a cohesive finish, not a punch list that never closes. Formal permits are often not required for cosmetic paint. Moving walls, changing windows, or reworking kitchens and baths may need building review — city or county depending on the parcel. Contractors working in Washington should be registered through the [Washington State Department of Labor & Industries](https://lni.wa.gov/); homeowners can verify license LANEHHB7912R there.
+The point of a combined painting and general contracting team is sequencing. Demolition, carpentry, and coatings get planned so the last thing you see is a cohesive finish, not a punch list that never closes. Formal permits are often not required for cosmetic paint. Moving walls, changing windows, or reworking kitchens and baths may need building review — city or county depending on the parcel. Contractors working in Washington should be registered through the [Washington State Department of Labor & Industries](https://lni.wa.gov/); homeowners can verify license LANEHHB791R2 there.
 
 Utility planning shows up on remodel scopes too. Many homes in the service area are served by [Puget Sound Energy](https://www.pse.com/). New lighting, panel questions, or heating changes should be scoped before finish work starts so the paint and carpentry sequence is not rebuilt around a late utility surprise.
 

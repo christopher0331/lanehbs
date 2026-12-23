@@ -694,7 +694,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
     introLead:
       "SE Tahoma Way connects Maple Valley neighborhoods to Maple View Middle School, Rock Creek Elementary, Summit Park, and the high school traffic farther south. The houses along it — 1980s through 2000s ramblers and two-stories with fenced backyards — see the same wet winters as Wilderness Rim but with collector-road dust on the elevations that face the pavement.",
     introBody:
-      "Lane Home & Business Services LLC estimates Tahoma-area jobs from Lake Tapps with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a house count on your block. We will walk trim, decks, and interior wear honestly, then schedule wash, repair, and coating around school-year access and occupied-home routines. This SE Tahoma Way corridor is not Covington’s 24-home Tahoma Crest pocket on 181st Place SE and SE 242nd — that plat sits next to Maple View’s Covington campus and runs Kent School District, not this collector.",
+      "Lane Home & Business Services LLC estimates Tahoma-area jobs from Lake Tapps with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a house count on your block. We will walk trim, decks, and interior wear honestly, then schedule wash, repair, and coating around school-year access and occupied-home routines. This SE Tahoma Way corridor is not Covington’s 24-home Tahoma Crest pocket on 181st Place SE and SE 242nd — that plat sits next to Maple View’s Covington campus and runs Kent School District, not this collector.",
     trustCards: [
       {
         icon: "school",
@@ -820,7 +820,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "You walk the job with us. Licensed, insured closeout — LANEHHB7912R.",
+        body: "You walk the job with us. Licensed, insured closeout — LANEHHB791R2.",
       },
     ],
     attractions: [
@@ -1036,7 +1036,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB7912R — same as every other Maple Valley job.",
+        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB791R2 — same as every other Maple Valley job.",
       },
     ],
     attractions: [
@@ -1343,7 +1343,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
     introLead:
       "Lake Desire sits on the west side of the CDP; Spring Lake sits on the east. Between them, Echo Mountain and Spring Lake / Lake Desire Park keep a lot of siding in shade. West Lake Desire Drive SE, East Lake Desire Drive SE, West Spring Lake Drive SE, and East Spring Lake Drive SE are residential loops — not Witte Road park frontage and not a gated golf island. The WDFW gravel access and fishing platform bring weekend trailers onto those same streets.",
     introBody:
-      "Lane Home & Business Services LLC covers this unincorporated strip from Lake Tapps as part of Maple Valley-area work. Lane Vanderwaal will not invent a house count on 196th Avenue SE or claim a launch-day resume. We will walk elevations, decks, and trim honestly, then wash, repair, and coat for kettle-lake moisture and forest dry times. Licensed as LANEHHB7912R — King County rules when the work is structural.",
+      "Lane Home & Business Services LLC covers this unincorporated strip from Lake Tapps as part of Maple Valley-area work. Lane Vanderwaal will not invent a house count on 196th Avenue SE or claim a launch-day resume. We will walk elevations, decks, and trim honestly, then wash, repair, and coat for kettle-lake moisture and forest dry times. Licensed as LANEHHB791R2 — King County rules when the work is structural.",
     trustCards: [
       {
         icon: "waves",
@@ -1469,7 +1469,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "You walk the job with us. Licensed, insured closeout — LANEHHB7912R.",
+        body: "You walk the job with us. Licensed, insured closeout — LANEHHB791R2.",
       },
     ],
     attractions: [
@@ -1559,7 +1559,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
     introLead:
       "The Meadows at Rock Creek plat was laid out in 2004 so the builder could fit more homes on narrower streets. In exchange, the city and the CC&Rs banned on-street parking. Houses along 225th Place SE, 226th Place SE, and 227th Place SE are close-in 2000s craftsman two-stories — cement plank, stone accents, backyard decks — sitting on a hill that is designed to shed water toward SE 268th Street. The south perimeter looks at Kent-Kangley (SE 272nd). That is a different job than the SR 169 strip-mall corners a few blocks west, and it is not Summit’s newer streetscape or Wilderness Rim’s canopy hillside.",
     introBody:
-      "Lane Home & Business Services LLC estimates Meadows at Rock Creek jobs from Lake Tapps with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a house count on 227th Place SE or claim a seat on the Architectural Review Committee. We will walk siding, decks, and trim honestly, help you put manufacturer names and color codes on the ARC packet, paint the required 3×3 base and 1×1 trim swatches when you need them, then wash, repair, and coat so the approved color actually lasts. City permits still sit with Maple Valley Building when the work is structural.",
+      "Lane Home & Business Services LLC estimates Meadows at Rock Creek jobs from Lake Tapps with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a house count on 227th Place SE or claim a seat on the Architectural Review Committee. We will walk siding, decks, and trim honestly, help you put manufacturer names and color codes on the ARC packet, paint the required 3×3 base and 1×1 trim swatches when you need them, then wash, repair, and coat so the approved color actually lasts. City permits still sit with Maple Valley Building when the work is structural.",
     trustCards: [
       {
         icon: "clipboard",
@@ -1685,7 +1685,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "You walk elevations and rooms with us. Licensed, insured closeout — LANEHHB7912R.",
+        body: "You walk elevations and rooms with us. Licensed, insured closeout — LANEHHB791R2.",
       },
     ],
     attractions: [
@@ -1777,7 +1777,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
     introLead:
       "Hobart is not in-town Maple Valley and it is not Ravensdale’s coal-country south edge. Issaquah-Hobart Road and SE 208th Street still carry farm equipment and horse trailers. Custom houses, shops, and older farmhouses sit on lots that stay wet under alder and fir, while the walls that face the highway take grit from SR 18. Prep is two problems at once: moss in the trees and film on the arterial elevation.",
     introBody:
-      "Lane Home & Business Services LLC covers Hobart as part of Maple Valley work from a Lake Tapps base — licensed LANEHHB7912R, Lane Vanderwaal on the estimate. We will not invent a gate-code list on Hobart-Taylor Mountain Road SE. We will walk your siding, deck, and fence line, tell you what is King County structural versus paint, and stage so pasture, well, and the neighbor’s turnout stay usable.",
+      "Lane Home & Business Services LLC covers Hobart as part of Maple Valley work from a Lake Tapps base — licensed LANEHHB791R2, Lane Vanderwaal on the estimate. We will not invent a gate-code list on Hobart-Taylor Mountain Road SE. We will walk your siding, deck, and fence line, tell you what is King County structural versus paint, and stage so pasture, well, and the neighbor’s turnout stay usable.",
     trustCards: [
       {
         icon: "car",
@@ -1903,7 +1903,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Elevations and fence lines walked in daylight. Licensed closeout — LANEHHB7912R — same as every other Maple Valley-area job.",
+        body: "Elevations and fence lines walked in daylight. Licensed closeout — LANEHHB791R2 — same as every other Maple Valley-area job.",
       },
     ],
     attractions: [
@@ -1993,7 +1993,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
     introLead:
       "The Shadow Lake census place sits between Maple Valley to the southeast, Covington to the south, and Maple Heights–Lake Desire to the north. SE Petrovitsky Road is the commuter edge. The namesake lake is a small, mostly private kettle in the western part of the CDP — useful humidity, not Lake Wilderness Park’s public beach and playground. Houses along 184th Ave SE, Peter Grubb Road SE, SE Lake Youngs Road, and the numbered laterals (SE 213th, SE 216th) sit under trees next to wetland and bog soils.",
     introBody:
-      "Lane Home & Business Services LLC covers this stretch from Lake Tapps as part of regular Maple Valley work. Lane Vanderwaal will not invent a house count on Sweeney Road SE or a shoreline resume on the kettle lake. We will wash moss, inspect fence posts in wet ground, and schedule around Shadow Lake Elementary so a trailer is not sitting in the 22620 Sweeney Road SE pickup line. Licensed as LANEHHB7912R. Mailing addresses here often say Maple Valley 98038 or Renton 98058; the permit office is usually King County, not city hall.",
+      "Lane Home & Business Services LLC covers this stretch from Lake Tapps as part of regular Maple Valley work. Lane Vanderwaal will not invent a house count on Sweeney Road SE or a shoreline resume on the kettle lake. We will wash moss, inspect fence posts in wet ground, and schedule around Shadow Lake Elementary so a trailer is not sitting in the 22620 Sweeney Road SE pickup line. Licensed as LANEHHB791R2. Mailing addresses here often say Maple Valley 98038 or Renton 98058; the permit office is usually King County, not city hall.",
     trustCards: [
       {
         icon: "trees",
@@ -2119,7 +2119,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB7912R — same standard as in-town Maple Valley.",
+        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB791R2 — same standard as in-town Maple Valley.",
       },
     ],
     attractions: [
@@ -2209,7 +2209,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
     introLead:
       "Homes in Cedar Downs sit inside five recorded HOA divisions (1, 2, 3, 5, and 7) entered from Witte Road SE onto SE 254th Place. King County’s Cedar Creek forest opens from a trailhead on SE 253rd Street, between 212th Place SE and SE 252nd Place. That is a different moisture and staging problem than SR 169 dust at Four Corners, the city swim beach at Lake Wilderness, or the private shoreline lots we write about on the Covington Pipe Lake page. Most Cedar Downs houses are inland custom homes from the mid-1970s onward — large lots, mature trees, and algae on north siding — with member access to a private park on Pipe Lake rather than a dock in every backyard.",
     introBody:
-      "Lane Home & Business Services LLC estimates Cedar Downs jobs from Lake Tapps with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a house count on 215th Place SE or claim a résumé of ACC hearings. We will walk trim, rails, and occupied interiors honestly, then ask what the Architectural Control Committee already expects before anyone talks color. Maple Valley Building still owns structural decks and new fences. Prep still starts the same way: wash, repair, prime, then coat.",
+      "Lane Home & Business Services LLC estimates Cedar Downs jobs from Lake Tapps with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a house count on 215th Place SE or claim a résumé of ACC hearings. We will walk trim, rails, and occupied interiors honestly, then ask what the Architectural Control Committee already expects before anyone talks color. Maple Valley Building still owns structural decks and new fences. Prep still starts the same way: wash, repair, prime, then coat.",
     trustCards: [
       {
         icon: "clipboard",
@@ -2335,7 +2335,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB7912R — same as every other Maple Valley job.",
+        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB791R2 — same as every other Maple Valley job.",
       },
     ],
     attractions: [
@@ -2429,7 +2429,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
     introLead:
       "King County’s lake page is blunt: Lake Francis covers about 20 acres, averages four feet deep, and has no public park or boat ramp on the water. Houses along SE Lake Francis Road, SE 188th Street, SE 192nd Street, 228th Avenue SE, and 236th Avenue SE sit on rural lots — some shoreline, most inland under trees. That is a different geometry than Lake Wilderness Park’s public beach on Witte Road, and it is not Lake Desire’s WDFW gravel ramp and two-lake CDP to the northwest.",
     introBody:
-      "Lane Home & Business Services LLC estimates Lake Francis jobs from Lake Tapps with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a house count on Lake Francis Road or claim we stained a dock that is not ours to name. We will walk your trim, north walls, and deck boards honestly, then tell you whether the parcel is King County — and whether the work sits near shoreline jurisdiction — before anyone talks color. Elderwood sits farther northeast; it is the same rural belt on this page, not a second neighborhood route.",
+      "Lane Home & Business Services LLC estimates Lake Francis jobs from Lake Tapps with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a house count on Lake Francis Road or claim we stained a dock that is not ours to name. We will walk your trim, north walls, and deck boards honestly, then tell you whether the parcel is King County — and whether the work sits near shoreline jurisdiction — before anyone talks color. Elderwood sits farther northeast; it is the same rural belt on this page, not a second neighborhood route.",
     trustCards: [
       {
         icon: "waves",
@@ -2555,7 +2555,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Elevations and gates walked in daylight. Licensed, insured closeout — LANEHHB7912R.",
+        body: "Elevations and gates walked in daylight. Licensed, insured closeout — LANEHHB791R2.",
       },
     ],
     attractions: [
@@ -2649,7 +2649,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
     introLead:
       "The ridge was platted as Maple Ridge Highlands, then split when Polygon sold later divisions: Maple Woods covers Divisions 1 and 2; Maple Ridge Highlands covers Divisions 3 and 4 — 274 homes, five HOA parks, and 2.2 acres of engineered steep slopes between the house rows. Streets people actually use are SE Maple Ridge Drive, Maple Ridge Way SE, SE 273rd Street, SE 275th Street, SE 276th Street, 245th Avenue SE, 254th Way SE, and SE 281st Way. That is a different geometry than Wilderness Rim’s older canopy hillside, Summit’s collector streetscape, or Meadows at Rock Creek on SE 268th.",
     introBody:
-      "Lane Home & Business Services LLC estimates Maple Ridge Highlands jobs from Lake Tapps with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a house count on Maple Ridge Way SE or claim a seat on the Architectural Control Committee. We will walk siding, decks, and lot-line fences honestly, help you file the 30-day same-color notice or a color-change packet with samples, and restain fences to the association’s published Sherwin-Williams Spice Chest (3513) when that is the rule — not Meadows at Rock Creek’s Cedar Bark #3511. City permits still sit with Maple Valley Building when the work is structural. Maple Woods, The Arbors, and The Terraces share the ridge and the Henry’s Ridge trail network; they are covered on this page, not as extra routes.",
+      "Lane Home & Business Services LLC estimates Maple Ridge Highlands jobs from Lake Tapps with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a house count on Maple Ridge Way SE or claim a seat on the Architectural Control Committee. We will walk siding, decks, and lot-line fences honestly, help you file the 30-day same-color notice or a color-change packet with samples, and restain fences to the association’s published Sherwin-Williams Spice Chest (3513) when that is the rule — not Meadows at Rock Creek’s Cedar Bark #3511. City permits still sit with Maple Valley Building when the work is structural. Maple Woods, The Arbors, and The Terraces share the ridge and the Henry’s Ridge trail network; they are covered on this page, not as extra routes.",
     trustCards: [
       {
         icon: "clipboard",
@@ -2775,7 +2775,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "You walk elevations, decks, and rooms with us. Licensed, insured closeout — LANEHHB7912R.",
+        body: "You walk elevations, decks, and rooms with us. Licensed, insured closeout — LANEHHB791R2.",
       },
     ],
     attractions: [
@@ -2869,7 +2869,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
     introLead:
       "Homes along Dorre Don Way SE sit between the Cedar River and SR 169. Lower Dorre Don Way SE and the island addressed as Dorre Don Court SE take the wettest air; Upper Dorre Don Way SE climbs the bank under trees. Orchard Grove is the older south-end plat on the same corridor — not a separate Lake Wilderness beach neighborhood. King County’s Dorre Don Reach Natural Area holds roughly seventy acres of riparian land along about a mile and a half of river, so the “park next door” is ecological land, not a swim beach. Winter 2025 floods even closed a stretch of the Cedar River Trail near that natural area; the same weather is why siding and decks here fail from moisture, not from a missing HOA color chip.",
     introBody:
-      "Lane Home & Business Services LLC estimates Dorre Don jobs from Lake Tapps with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a house count on Lower Dorre Don Way SE or claim a résumé of flood buyouts. We will walk trim, rails, and occupied interiors honestly, then ask whether the parcel is King County structural work, floodplain-adjacent, or paint-only. Prep still starts the same way: wash, repair, prime, then coat — on a day the river road is actually open.",
+      "Lane Home & Business Services LLC estimates Dorre Don jobs from Lake Tapps with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a house count on Lower Dorre Don Way SE or claim a résumé of flood buyouts. We will walk trim, rails, and occupied interiors honestly, then ask whether the parcel is King County structural work, floodplain-adjacent, or paint-only. Prep still starts the same way: wash, repair, prime, then coat — on a day the river road is actually open.",
     trustCards: [
       {
         icon: "waves",
@@ -2995,7 +2995,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB7912R — same standard as in-town Maple Valley.",
+        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB791R2 — same standard as in-town Maple Valley.",
       },
     ],
     attractions: [
@@ -3089,7 +3089,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
     introLead:
       "Cherokee Bay Community Club’s About page lists about 868 homes, nine miles of private roadways, and a water system the club maintains. The four-acre park at the heart of those streets has a swimming beach and dock, tennis and basketball courts, a fenced playground, a resident boat launch, and a dog park. Houses on SE 265th Way, SE 266th Place, 220th Avenue SE, 218th Avenue SE, and Dogwood Drive sit in that same closed-street pocket — moss on north siding, slick deck treads after a rain, and neighbors who already share the beach instead of a public launch lot.",
     introBody:
-      "Lane Home & Business Services LLC estimates Cherokee Bay jobs from a Lake Tapps base with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a house count on 220th Avenue SE or claim we stained a named dock on Lake Lucerne. We will walk your trim, shaded deck, and occupied kitchen honestly, then send structural questions to the City of Maple Valley and exterior-change questions to the club ACC — not to Covington Building, and not to King County’s unincorporated desk, unless the parcel actually sits outside the city. The club’s own About page dates the neighborhood to the 1970s and the resort years to the 1940s; we use those club facts instead of realtor origin stories. Lake Lucerne is covered here as the Maple Valley kettle next to Pipe Lake — we are not launching a separate Lucerne page. Prep still starts the same way: wash, repair, prime, then coat.",
+      "Lane Home & Business Services LLC estimates Cherokee Bay jobs from a Lake Tapps base with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a house count on 220th Avenue SE or claim we stained a named dock on Lake Lucerne. We will walk your trim, shaded deck, and occupied kitchen honestly, then send structural questions to the City of Maple Valley and exterior-change questions to the club ACC — not to Covington Building, and not to King County’s unincorporated desk, unless the parcel actually sits outside the city. The club’s own About page dates the neighborhood to the 1970s and the resort years to the 1940s; we use those club facts instead of realtor origin stories. Lake Lucerne is covered here as the Maple Valley kettle next to Pipe Lake — we are not launching a separate Lucerne page. Prep still starts the same way: wash, repair, prime, then coat.",
     trustCards: [
       {
         icon: "clipboard",
@@ -3215,7 +3215,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB7912R — same as every other Maple Valley job.",
+        body: "Punch list in daylight. Licensed, insured closeout — LANEHHB791R2 — same as every other Maple Valley job.",
       },
     ],
     attractions: [
@@ -3309,7 +3309,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
     introLead:
       "King County’s small-lakes record lists Lake Retreat at 51 acres, about 50 feet deep, with no public park and no boat ramp. The working addresses are SE Lake Retreat North Drive, SE Lake Retreat South Drive, and Retreat-Kanaskat Road SE. Access is east on SE Kent-Kangley Road from Four Corners, then south onto Retreat-Kanaskat. That is a different geometry than Ravensdale Way at Landsburg Road SE by the market, and it is not Lake Francis’s private kettle on SE Lake Francis Road or Lake Desire’s WDFW access north of town.",
     introBody:
-      "Lane Home & Business Services LLC estimates Lake Retreat jobs from a Lake Tapps base with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a dock count on SE Lake Retreat South Drive or claim we painted the camp dining hall. We will walk your siding, lake deck, and occupied interiors honestly, then send structural questions to King County. Lake Retreat Camp is a private ministry campus on the same road — a traffic and staging fact, not a customer list. Ravensdale Retreat Natural Area is a different 145-acre King County woods next to Ravensdale Park, not this shoreline. We are not building a separate Kanaskat, Palmer, Landsburg, or Retreat-Kanaskat Road page. Those names sit on this corridor.",
+      "Lane Home & Business Services LLC estimates Lake Retreat jobs from a Lake Tapps base with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a dock count on SE Lake Retreat South Drive or claim we painted the camp dining hall. We will walk your siding, lake deck, and occupied interiors honestly, then send structural questions to King County. Lake Retreat Camp is a private ministry campus on the same road — a traffic and staging fact, not a customer list. Ravensdale Retreat Natural Area is a different 145-acre King County woods next to Ravensdale Park, not this shoreline. We are not building a separate Kanaskat, Palmer, Landsburg, or Retreat-Kanaskat Road page. Those names sit on this corridor.",
     trustCards: [
       {
         icon: "waves",
@@ -3435,7 +3435,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Elevations, rooms, and gates walked in daylight. Licensed, insured closeout — LANEHHB7912R — same as every other Maple Valley-area job.",
+        body: "Elevations, rooms, and gates walked in daylight. Licensed, insured closeout — LANEHHB791R2 — same as every other Maple Valley-area job.",
       },
     ],
     attractions: [
@@ -3528,7 +3528,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
     introLead:
       "Elk Run’s working streets sit south of Kent-Kangley and west of 228th Avenue SE: SE 277th Place, SE 279th Street, 226th Court SE, 227th Court SE, 227th Place SE, and SE 277th Street. The neighborhood was platted to border Elk Run Golf Course, which closed on October 19, 2014 after King County sold the leased front nine for Tahoma High School’s campus. What remains next door is a city-maintained greenbelt between SE 277th and SE 279th, and Elk Run Farm at 27625 228th Avenue SE on 4.5 acres of the old course. That is a different geometry than Four Corners’ SR 169 / Kent-Kangley stall row, and it is not Maple Ridge Highlands’ 2007 hillside on SE Maple Ridge Drive.",
     introBody:
-      "Lane Home & Business Services LLC estimates Elk Run jobs from a Lake Tapps base with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a house count on SE 277th Place or claim we stained the 228th Avenue common fence for the association. We will walk your 1990s siding, backyard deck, and occupied interiors honestly, then send structural questions to Maple Valley Building and exterior-change questions to whichever Elk Run division actually holds your CC&Rs. Five divisions share the name. Divisions 3 and 5 are a 65-home volunteer HOA on the 277th / 279th / 226th / 227th courts. We confirm the file from the address. This is not Elk Meadows in Enumclaw on Riggs Drive E. We are not building a separate 228th Avenue, SE 277th Place, Maple View, or Sunridge page.",
+      "Lane Home & Business Services LLC estimates Elk Run jobs from a Lake Tapps base with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a house count on SE 277th Place or claim we stained the 228th Avenue common fence for the association. We will walk your 1990s siding, backyard deck, and occupied interiors honestly, then send structural questions to Maple Valley Building and exterior-change questions to whichever Elk Run division actually holds your CC&Rs. Five divisions share the name. Divisions 3 and 5 are a 65-home volunteer HOA on the 277th / 279th / 226th / 227th courts. We confirm the file from the address. This is not Elk Meadows in Enumclaw on Riggs Drive E. We are not building a separate 228th Avenue, SE 277th Place, Maple View, or Sunridge page.",
     trustCards: [
       {
         icon: "clipboard",
@@ -3654,7 +3654,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Elevations, rooms, and gates walked in daylight. Licensed, insured closeout — LANEHHB7912R — same as every other Maple Valley-area job.",
+        body: "Elevations, rooms, and gates walked in daylight. Licensed, insured closeout — LANEHHB791R2 — same as every other Maple Valley-area job.",
       },
     ],
     attractions: [
@@ -3748,7 +3748,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
     introLead:
       "Lake Forest Estates’ working streets sit between Maple Valley Highway and the east shore of Lake Wilderness: SE 253rd Place at the Tract L entrance, 232nd Avenue SE, 233rd Avenue SE, 234th Avenue SE, 235th Way SE, 236th Court SE, SE 252nd Court, SE 252nd Street, SE 253rd Street, and SE 254th Street. The recorded plat (King County BALD File No. 888-21) set aside Tracts A and J as a private waterfront park, Tract F as private parking and recreation, and Native Growth Protection Tracts G, H, and I for shoreline and slope protection. That is a different geometry than Lake Wilderness Park’s public beach on Witte Road, and it is not Cherokee Bay’s private-road HOA on Pipe Lake and Lake Lucerne.",
     introBody:
-      "Lane Home & Business Services LLC estimates Lake Forest Estates jobs from a Lake Tapps base with licensed, insured standards — LANEHHB7912R. Lane Vanderwaal will not invent a house count on 232nd Avenue SE or claim we painted the SR 169 association fence. We will walk your wood-look siding, backyard deck, and occupied interiors honestly, then send structural questions to Maple Valley Building and exterior-color questions to the Lake Forest Estates ACC at PO Box 782. The homeowners’ association incorporated on April 21, 2004 (UBI 602388351); the CC&Rs were revised that May after NOVASTAR Enterprises dedicated the common areas. The HOA park address is 23192 SE 253rd Place. This is not Cedar Downs off Witte Road SE and not Four Corners retail. We are not building a separate SE 253rd Place, 232nd Avenue, Sawyer Crest, or Lake Wilderness Country Club page.",
+      "Lane Home & Business Services LLC estimates Lake Forest Estates jobs from a Lake Tapps base with licensed, insured standards — LANEHHB791R2. Lane Vanderwaal will not invent a house count on 232nd Avenue SE or claim we painted the SR 169 association fence. We will walk your wood-look siding, backyard deck, and occupied interiors honestly, then send structural questions to Maple Valley Building and exterior-color questions to the Lake Forest Estates ACC at PO Box 782. The homeowners’ association incorporated on April 21, 2004 (UBI 602388351); the CC&Rs were revised that May after NOVASTAR Enterprises dedicated the common areas. The HOA park address is 23192 SE 253rd Place. This is not Cedar Downs off Witte Road SE and not Four Corners retail. We are not building a separate SE 253rd Place, 232nd Avenue, Sawyer Crest, or Lake Wilderness Country Club page.",
     trustCards: [
       {
         icon: "clipboard",
@@ -3874,7 +3874,7 @@ export const mapleValleyNeighborhoods: Neighborhood[] = [
       },
       {
         title: "Walkthrough & Licensed Closeout",
-        body: "Elevations, rooms, and gates walked in daylight. Licensed, insured closeout — LANEHHB7912R — same as every other Maple Valley-area job.",
+        body: "Elevations, rooms, and gates walked in daylight. Licensed, insured closeout — LANEHHB791R2 — same as every other Maple Valley-area job.",
       },
     ],
     attractions: [
