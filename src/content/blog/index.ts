@@ -1,4 +1,5 @@
 import type { BlogPost } from "./types";
+import { crownMoldingInstallationPainting } from "./crown-molding-installation-painting";
 import { careTouchUpNewlyPaintedInterior } from "./care-touch-up-newly-painted-interior";
 import { cosmeticBathroomRefreshWithoutRemodel } from "./cosmetic-bathroom-refresh-without-remodel";
 import { fireplaceSurroundMantelRefresh } from "./fireplace-surround-mantel-refresh";
@@ -25,6 +26,7 @@ export type { BlogPost, BlogSection, BlogLink } from "./types";
 
 /** Newest first. */
 export const blogPosts: BlogPost[] = [
+  crownMoldingInstallationPainting,
   careTouchUpNewlyPaintedInterior,
   cosmeticBathroomRefreshWithoutRemodel,
   fireplaceSurroundMantelRefresh,
