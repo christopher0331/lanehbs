@@ -188,8 +188,8 @@ export const homeArticle: ServiceAreaArticle = {
       alt: "Completed deck and exterior project near Lake Tapps",
     },
     {
-      src: "/images/painting16.jpg",
-      alt: "Interior kitchen cabinet painting project",
+      src: "/images/from-lane/lane-39-kitchen-remodel-after.webp",
+      alt: "Kitchen remodel with white Shaker cabinets, quartz counters, and an open pass-through",
     },
     {
       src: "/images/from-lane/lane-25-1450.jpg",

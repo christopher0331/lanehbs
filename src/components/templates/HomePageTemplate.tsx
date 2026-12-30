@@ -8,6 +8,7 @@ import {
   Phone,
   Sun,
 } from "lucide-react";
+import BeforeAfterProjects from "@/components/BeforeAfterProjects";
 import Hero from "@/components/Hero";
 import HomeCta from "@/components/HomeCta";
 import JsonLd from "@/components/seo/JsonLd";
@@ -193,6 +194,8 @@ export default function HomePageTemplate() {
       </section>
 
       <Services />
+
+      <BeforeAfterProjects showGalleryLink />
 
       <section className="py-20 bg-[#0d0d0d] border-y border-white/5">
         <div className="max-w-7xl mx-auto px-6">

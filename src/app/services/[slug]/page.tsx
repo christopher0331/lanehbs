@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { CheckCircle, Phone, ArrowRight } from "lucide-react";
 import JsonLd from "@/components/seo/JsonLd";
 import PageHero from "@/components/PageHero";
+import ProjectPhotoGrid from "@/components/ProjectPhotoGrid";
 import { SITE_CONFIG } from "@/constants/siteConfig";
 import { serviceAreaCities } from "@/lib/locations";
 import {
@@ -118,6 +119,13 @@ export default async function ServiceDetailPage({ params }: Props) {
           </div>
         </div>
       </section>
+
+      {service.projectPhotos ? (
+        <ProjectPhotoGrid
+          heading={`${service.title} project photos`}
+          photos={service.projectPhotos}
+        />
+      ) : null}
 
       <section className="py-16 bg-[#111111] border-y border-white/5">
         <div className="max-w-7xl mx-auto px-6">
