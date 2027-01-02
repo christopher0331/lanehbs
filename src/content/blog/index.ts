@@ -1,4 +1,5 @@
 import type { BlogPost } from "./types";
+import { planNewDeckSizeLocationMaterials } from "./plan-new-deck-size-location-materials";
 import { upgradeDeckRailingsWoodMetal } from "./upgrade-deck-railings-wood-metal";
 import { careTouchUpNewlyPaintedInterior } from "./care-touch-up-newly-painted-interior";
 import { cosmeticBathroomRefreshWithoutRemodel } from "./cosmetic-bathroom-refresh-without-remodel";
@@ -26,6 +27,7 @@ export type { BlogPost, BlogSection, BlogLink } from "./types";
 
 /** Newest first. */
 export const blogPosts: BlogPost[] = [
+  planNewDeckSizeLocationMaterials,
   upgradeDeckRailingsWoodMetal,
   careTouchUpNewlyPaintedInterior,
   cosmeticBathroomRefreshWithoutRemodel,
